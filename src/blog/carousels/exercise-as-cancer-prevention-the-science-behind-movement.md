@@ -2,6 +2,7 @@
 title: "Exercise as Cancer Prevention: The Science Behind Movement"
 date: 2026-11-02
 category: Prevention and screening
+series: Prevention and screening
 slides:
   - /uploads/images/1-1.png
   - /uploads/images/2-1.png

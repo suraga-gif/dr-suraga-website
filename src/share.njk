@@ -11,7 +11,7 @@ eleventyExcludeFromCollections: true
 <section class="page-header">
   <div class="container">
     <h1>Share kit</h1>
-    <p class="page-lede">Ready-to-paste text for each article and carousel, for your Google Business Profile updates and Instagram. Scheduled posts are at the top, then published ones, newest first.</p>
+    <p class="page-lede">Ready-to-paste text for each article and carousel, for your Google Business Profile updates and Instagram. Posts waiting for your approval are listed first. Below them come scheduled posts, then published ones, newest first.</p>
   </div>
 </section>
 
@@ -38,6 +38,18 @@ eleventyExcludeFromCollections: true
         <li><img src="/assets/img/qr/qr-links.png" alt="" width="72" height="72" eleventy:ignore><span><strong>QR: links page</strong> (book, WhatsApp, call, articles)<br><a href="/assets/img/qr/qr-links.svg" download>SVG for printers</a></span><a class="btn btn-secondary" href="/assets/img/qr/qr-links.png" download>Download</a></li>
       </ul>
     </details>
+
+    {%- if pendingApproval.length %}
+    <section class="pending-approval" aria-labelledby="pending-heading">
+      <h2 id="pending-heading">Waiting for your approval ({{ pendingApproval.length }})</h2>
+      <p>These are hidden from the website. To approve one, open it in the <a href="/admin/">editor</a>, fill in any [DR. SURAGA] notes, and switch <strong>Hide from website</strong> off. It goes live at about 7 am on its date, or straight away if the date has passed.</p>
+      <ol>
+        {%- for item in pendingApproval %}
+        <li><strong>{{ item.title }}</strong><br><span class="pending-meta">{{ item.date | readableDate }}{% if item.series %} · {{ item.series }}{% endif %}{% if item.isCarousel %} · Carousel{% endif %}{% if item.notesToFill %} · {{ item.notesToFill }} note{{ "s" if item.notesToFill > 1 }} to fill in{% endif %}</span></li>
+        {%- endfor %}
+      </ol>
+    </section>
+    {%- endif %}
 
     {%- for post in collections.scheduledPosts.concat(collections.posts) %}
     {%- set postUrl = site.url + (post.url or post.data.futureUrl) %}

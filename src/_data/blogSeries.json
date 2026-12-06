@@ -1,0 +1,9 @@
+[
+  { "name": "Understanding cancer", "slug": "understanding-cancer", "blurb": "How cancer starts, grows, spreads and sometimes comes back, explained in plain words. Read the parts in order.", "numbered": true },
+  { "name": "Cancer awareness", "slug": "cancer-awareness", "blurb": "Articles for cancer awareness months and days through the year." },
+  { "name": "Know your cancer", "slug": "know-your-cancer", "blurb": "One cancer at a time: the warning signs, the tests and what happens next." },
+  { "name": "Prevention and screening", "slug": "prevention-and-screening", "blurb": "Habits, vaccines and check-ups that lower your risk or catch cancer early." },
+  { "name": "Surgery explained", "slug": "surgery-explained", "blurb": "Laparoscopic, robotic and open cancer surgery: what they are, how to prepare and how recovery goes." },
+  { "name": "Myth busters", "slug": "myth-busters", "blurb": "Common beliefs about cancer that delay care, and what the evidence actually says." },
+  { "name": "Advances in cancer care", "slug": "advances-in-cancer-care", "blurb": "Newer treatments and tests such as immunotherapy and genetic testing, and who they help." }
+]

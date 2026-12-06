@@ -391,7 +391,8 @@ body { padding-bottom: calc(var(--action-bar-height) + env(safe-area-inset-botto
 .section-head-row > div { max-width: 40rem; }
 
 /* Topic filter: links on the blog, buttons on the videos page */
-.topic-filter ul { list-style: none; margin: 0 0 2rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.topic-filter-label { margin: 0 0 0.6rem; font-family: var(--font-head); font-size: var(--tiny); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+.topic-filter ul { list-style: none; margin: 0 0 1.75rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .topic-filter a, .topic-filter button {
   display: inline-flex; align-items: center; min-height: 40px; padding: 0.25rem 0.9rem;
   border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
@@ -420,6 +421,14 @@ body { padding-bottom: calc(var(--action-bar-height) + env(safe-area-inset-botto
 .empty-state { max-width: 36rem; padding: 2rem; background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius); }
 
 /* Post page */
+.post-series { margin: 0 0 0.5rem; font-family: var(--font-head); font-size: var(--tiny); font-weight: 500; }
+.post-series a { color: var(--ink-soft); }
+.series-nav { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.series-nav h2 { font-size: 1.125rem; margin: 0 0 0.75rem; }
+.series-nav ol { margin: 0 0 0.75rem; padding-left: 1.25rem; }
+.series-nav li { margin: 0.3rem 0; }
+.series-nav [aria-current="page"] { font-weight: 600; }
+.series-nav-all { margin: 0; font-family: var(--font-head); font-size: var(--small); }
 .post-category { margin: 0 0 0.5rem; font-family: var(--font-head); font-size: var(--small); font-weight: 500; color: var(--blue); }
 .post-meta { display: flex; gap: 0.6rem; margin-top: 1rem; font-family: var(--font-head); font-size: var(--tiny); color: var(--ink-soft); }
 .post-cover { margin: 0 0 2rem; }
@@ -590,3 +599,10 @@ body { padding-bottom: calc(var(--action-bar-height) + env(safe-area-inset-botto
 .qr-downloads img { flex-shrink: 0; border: 1px solid var(--line); }
 .qr-downloads span { flex: 1; font-size: var(--small); line-height: 1.45; }
 .qr-downloads .btn { min-height: 40px; padding: 0.4rem 0.9rem; }
+
+/* Share kit: posts waiting for approval */
+.pending-approval { margin: 0 0 2.5rem; padding: 1.25rem 1.5rem; background: var(--blue-wash); border-radius: var(--radius); }
+.pending-approval h2 { font-size: 1.25rem; margin: 0 0 0.5rem; }
+.pending-approval ol { margin: 0.75rem 0 0; padding-left: 1.25rem; }
+.pending-approval li { margin: 0.5rem 0; }
+.pending-meta { font-family: var(--font-head); font-size: var(--tiny); color: var(--ink-soft); }

@@ -2,6 +2,7 @@
 title: "Blood in the stool: is it piles or something more?"
 date: 2026-10-18
 category: Colorectal cancer
+series: Know your cancer
 summary: Bleeding from the back passage is often blamed on piles. Usually that is right, but bowel cancer can cause the same symptom. Here is when to get it checked.
 cover: ""
 coverAlt: ""

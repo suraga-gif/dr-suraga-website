@@ -1,0 +1,16 @@
+---
+# One page per blog series, e.g. /blog/series/understanding-cancer/
+layout: layouts/base.njk
+pagination:
+  data: blogSeries
+  size: 1
+  alias: topic
+permalink: "/blog/series/{{ topic.slug }}/"
+eleventyComputed:
+  title: "{{ topic.name }}"
+  description: "{{ topic.blurb }}"
+---
+{%- set activeCategory = topic %}
+{%- set listPosts = collections.posts | whereSeries(topic.name) %}
+{%- if topic.numbered %}{% set listPosts = listPosts | sortBySeriesPart %}{% endif %}
+{% include "partials/blog-listing.njk" %}

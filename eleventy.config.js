@@ -78,6 +78,17 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("categoriesUsedIn", (categories = [], items = []) =>
     categories.filter((cat) => items.some((item) => item.data.category === cat.name))
   );
+  // Blog series (from blogSeries.json): a second way to browse posts, alongside the body-part topics
+  eleventyConfig.addFilter("whereSeries", (items = [], series) =>
+    series ? items.filter((item) => item.data.series === series) : items
+  );
+  eleventyConfig.addFilter("seriesUsedIn", (series = [], items = []) =>
+    series.filter((s) => items.some((item) => item.data.series === s.name))
+  );
+  eleventyConfig.addFilter("sortBySeriesPart", (items = []) =>
+    [...items].sort((a, b) => (a.data.seriesPart ?? 99) - (b.data.seriesPart ?? 99) || a.date - b.date)
+  );
+  eleventyConfig.addFilter("findSeries", (series = [], name) => series.find((s) => s.name === name));
   eleventyConfig.addFilter("whereFeatured", (items = []) => items.filter((item) => item.data.featured));
   eleventyConfig.addFilter("excludeUrl", (items = [], url) => items.filter((item) => item.url !== url));
   eleventyConfig.addFilter("limit", (items = [], n) => items.slice(0, n));

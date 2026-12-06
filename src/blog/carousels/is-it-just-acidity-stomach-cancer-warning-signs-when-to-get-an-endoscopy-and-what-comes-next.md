@@ -3,6 +3,7 @@ title: Is It Just Acidity? Stomach Cancer Warning Signs, When to Get an
   Endoscopy, and What Comes Next
 date: 2026-11-25
 category: Upper GI cancers
+series: Know your cancer
 slides:
   - /uploads/images/slide1cover.jpg
   - /uploads/images/slide2whyunnoticed.jpg

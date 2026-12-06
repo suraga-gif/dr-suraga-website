@@ -2,6 +2,7 @@
 title: "A mouth ulcer that won’t heal: when to see a doctor"
 date: 2026-10-19
 category: Head and neck
+series: Know your cancer
 summary: Most mouth ulcers heal within two weeks. One that doesn’t, especially if you use tobacco, needs to be examined. Here is what to look for.
 cover: ""
 coverAlt: ""

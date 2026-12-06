@@ -2,6 +2,7 @@
 title: "Pap smear or HPV test: which cervical screening is right?"
 date: 2026-11-05
 category: Prevention and screening
+series: Prevention and screening
 summary: Cervical cancer is one of the few cancers that can almost always be
   prevented. Here is how the Pap smear and HPV test work, when to start, and
   what a result means.

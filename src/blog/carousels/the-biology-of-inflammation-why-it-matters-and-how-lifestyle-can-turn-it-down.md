@@ -3,6 +3,7 @@ title: "The Biology of Inflammation: Why It Matters and How Lifestyle Can Turn
   It Down"
 date: 2026-10-26
 category: Prevention and screening
+series: Prevention and screening
 slides:
   - /uploads/images/1.png
   - /uploads/images/2.png

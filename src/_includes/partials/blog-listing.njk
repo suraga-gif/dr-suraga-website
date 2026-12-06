@@ -14,13 +14,25 @@
       </ol>
     </nav>
     <h1>{{ activeCategory.name if activeCategory else "Blog" }}</h1>
-    <p class="page-lede">Plain-language articles on spotting cancer early, understanding tests and treatment, and recovering well.</p>
+    <p class="page-lede">{{ activeCategory.blurb if activeCategory and activeCategory.blurb else "Plain-language articles on spotting cancer early, understanding tests and treatment, and recovering well." }}</p>
   </div>
 </section>
 
 <section class="section section-tight">
   <div class="container">
-    <nav class="topic-filter" aria-label="Blog topics">
+    {%- set usedSeries = blogSeries | seriesUsedIn(collections.posts) %}
+    {%- if usedSeries.length %}
+    <nav class="topic-filter" aria-labelledby="series-filter-label">
+      <p class="topic-filter-label" id="series-filter-label">Browse by series</p>
+      <ul>
+        {%- for s in usedSeries %}
+        <li><a href="/blog/series/{{ s.slug }}/"{% if activeCategory and activeCategory.slug == s.slug %} aria-current="page"{% endif %}>{{ s.name }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    {%- endif %}
+    <nav class="topic-filter" aria-labelledby="topic-filter-label">
+      <p class="topic-filter-label" id="topic-filter-label">Browse by part of the body</p>
       <ul>
         <li><a href="/blog/"{% if not activeCategory %} aria-current="page"{% endif %}>All articles</a></li>
         {%- if collections.columns.length %}

@@ -32,7 +32,7 @@ content:
     view:
       fields: [title, date, category, draft]
       primary: title
-      sort: [date, title]
+      sort: [date, title, draft]
       default:
         sort: date
         order: desc
@@ -69,6 +69,23 @@ content:
             - Robotic surgery
             - Prevention and screening
             - Patient guides
+      - name: series
+        label: Series
+        description: Optional. A second way readers can browse the blog. Choose the series this article belongs to.
+        type: select
+        options:
+          values: &series
+            - Understanding cancer
+            - Cancer awareness
+            - Know your cancer
+            - Prevention and screening
+            - Surgery explained
+            - Myth busters
+            - Advances in cancer care
+      - name: seriesPart
+        label: Part number in the series
+        description: Only for numbered series such as "Understanding cancer" (1, 2, 3...). Leave empty otherwise.
+        type: number
       - name: cover
         label: Cover image
         description: Optional. A wide photo works best. Never use a photo that shows a patient.
@@ -138,6 +155,12 @@ content:
         required: true
         options:
           values: *topics
+      - name: series
+        label: Series
+        description: Optional. A second way readers can browse the blog.
+        type: select
+        options:
+          values: *series
       - name: slides
         label: Slides
         description: Upload the carousel images in order, first slide first. Square or 4:5 images from Instagram/Canva work best.

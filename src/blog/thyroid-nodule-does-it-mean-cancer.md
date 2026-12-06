@@ -1,7 +1,8 @@
 ---
 title: "Thyroid nodule found: does it mean cancer?"
-date: 2026-11-13
+date: 2027-01-04
 category: Head and neck
+series: Cancer awareness
 summary: Thyroid nodules are very common and most are harmless. Here is how doctors work out which ones need attention, from the ultrasound to the FNAC report.
 description: "Found a thyroid nodule on ultrasound? Learn why most are not cancer, which signs matter, and how ultrasound, FNAC and follow-up help decide the next step."
 cover: ""
@@ -20,7 +21,7 @@ takeaways:
 instagram: ""
 pillar: D. Cancer types
 primary_keyword: is a thyroid nodule cancer
-awareness_event: none
+awareness_event: Thyroid Awareness Month (January)
 draft: true
 ---
 

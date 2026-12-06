@@ -8,7 +8,11 @@ layout: layouts/base.njk
   <header class="page-header">
     <div class="container">
       {% include "partials/breadcrumbs.njk" %}
+      {%- set thisSeries = blogSeries | findSeries(series) if series else null %}
       <p class="post-category">{% if isColumn %}Newspaper column · {{ newspaper }}{% else %}{{ category }}{% endif %}</p>
+      {%- if thisSeries %}
+      <p class="post-series"><a href="/blog/series/{{ thisSeries.slug }}/">{{ thisSeries.name }}{% if seriesPart %} · Part {{ seriesPart }}{% endif %}</a></p>
+      {%- endif %}
       <h1>{{ title }}</h1>
       {%- if summary and not isCarousel %}
       <p class="page-lede">{{ summary }}</p>
@@ -40,6 +44,21 @@ layout: layouts/base.njk
         {%- if isCarousel %}{{ caption | captionHtml | safe }}{% endif %}
         {{ content | safe }}
       </div>
+
+      {%- if thisSeries and thisSeries.numbered %}
+      {%- set seriesPosts = collections.posts | whereSeries(series) | sortBySeriesPart %}
+      {%- if seriesPosts.length > 1 %}
+      <nav class="series-nav" aria-labelledby="series-nav-heading">
+        <h2 id="series-nav-heading">More in this series: {{ thisSeries.name }}</h2>
+        <ol>
+          {%- for p in seriesPosts %}
+          <li>{% if p.url == page.url %}<span aria-current="page">{{ p.data.title }}</span>{% else %}<a href="{{ p.url }}">{{ p.data.title }}</a>{% endif %}</li>
+          {%- endfor %}
+        </ol>
+        <p class="series-nav-all"><a href="/blog/series/{{ thisSeries.slug }}/">See the whole series</a></p>
+      </nav>
+      {%- endif %}
+      {%- endif %}
 
       {%- if takeaways and takeaways.length %}
       <aside class="takeaways" aria-labelledby="takeaways-heading">
