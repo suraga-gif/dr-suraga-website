@@ -34,7 +34,7 @@ In [part 3](/blog/why-cancer-cells-dont-stop-growing/), we saw how cancer cells 
 
 ## Hallmark 5: building a blood supply
 
-A group of cancer cells can only grow to about the size of a pinhead using nutrients that seep in from nearby tissue. To grow bigger, it needs its own blood supply. <!-- REVIEW: "1 to 2 mm" is the usually quoted size limit without angiogenesis -->
+A group of cancer cells can only grow to about the size of a pinhead using nutrients that seep in from nearby tissue. To grow bigger, it needs its own blood supply.
 
 So cancer cells release signals that make the body grow new blood vessels towards them. This is called **angiogenesis**. The new vessels bring oxygen and food, and they also give cancer cells a route into the bloodstream.
 

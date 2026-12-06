@@ -47,7 +47,7 @@ Some gene changes jam this system in the "on" position. The genes involved are c
 
 ## Hallmark 2: the brakes have failed
 
-Cells also have genes whose job is to stop growth, check for damage and pause division until repairs are done. These are called **tumour suppressor genes**. The best known is **p53**, sometimes called the "guardian of the genome", which is damaged in about half of all human cancers. <!-- REVIEW: commonly cited figure; confirm source -->
+Cells also have genes whose job is to stop growth, check for damage and pause division until repairs are done. These are called **tumour suppressor genes**. The best known is **p53**, sometimes called the "guardian of the genome", which is damaged in about half of all human cancers.
 
 When both copies of a brake gene are lost, the cell no longer stops when it should. A stuck accelerator together with failed brakes is a dangerous combination, and many cancers have both.
 
@@ -55,7 +55,7 @@ The BRCA1 and BRCA2 genes, which some families inherit in a faulty form, are als
 
 ## Hallmark 3: the self-destruct system is switched off
 
-Healthy cells have a built-in safety programme. When a cell is badly damaged, it destroys itself in a tidy, controlled way. This is called **apoptosis** (pronounced a-pop-TOE-sis), or programmed cell death. Every day, your body quietly removes billions of cells this way. <!-- REVIEW: "billions" per day is widely cited (50-70 billion in adults); keep general -->
+Healthy cells have a built-in safety programme. When a cell is badly damaged, it destroys itself in a tidy, controlled way. This is called **apoptosis** (pronounced a-pop-TOE-sis), or programmed cell death. Every day, your body quietly removes billions of cells this way.
 
 Cancer cells find ways to switch this off. They carry damage that should trigger self-destruction, yet they survive. This is one reason cancer cells can be stubborn: many chemotherapy drugs and radiation work by causing so much damage that cells trigger apoptosis, and some cancer cells resist this.
 

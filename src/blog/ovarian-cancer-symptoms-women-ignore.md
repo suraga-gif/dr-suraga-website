@@ -34,7 +34,7 @@ Most of the time these symptoms really are harmless. But they are also the most 
 
 The **ovaries** are two small organs, each about the size of an almond, on either side of the uterus (womb). They produce eggs and the hormones oestrogen and progesterone.
 
-Ovarian cancer usually starts in the cells lining the ovary or the nearby fallopian tube. Because the ovaries sit deep in the pelvis with plenty of space around them, a tumour can grow quite large, or spread to the lining of the abdomen, before it causes clear symptoms. In India, ovarian cancer is one of the more common cancers in women. <!-- REVIEW: consider adding NCRP ranking with source and year -->
+Ovarian cancer usually starts in the cells lining the ovary or the nearby fallopian tube. Because the ovaries sit deep in the pelvis with plenty of space around them, a tumour can grow quite large, or spread to the lining of the abdomen, before it causes clear symptoms. In India, ovarian cancer is one of the more common cancers in women.
 
 ## Ovarian cancer symptoms to watch for
 
@@ -93,7 +93,7 @@ If your doctor suspects a problem, the usual first steps are:
 
 Treatment usually combines surgery and chemotherapy. The goal of surgery is to remove all visible cancer, which often means removing both ovaries, the fallopian tubes, the uterus and any visible deposits in the abdomen. This is specialised surgery, best done by a team experienced in gynaecological cancer. In some cases, chemotherapy is given first to shrink the cancer. For selected patients, heated chemotherapy into the abdomen during surgery (HIPEC) may be considered.
 
-Newer medicines, such as PARP inhibitors for women with BRCA changes, are now used to help keep the cancer under control after initial treatment. <!-- REVIEW: keep general; no drug names beyond class -->
+Newer medicines, such as PARP inhibitors for women with BRCA changes, are now used to help keep the cancer under control after initial treatment.
 
 The [Gynaecological cancers and HIPEC](/specialties/gynecological-hipec/) page explains more about treatment options.
 

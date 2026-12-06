@@ -110,11 +110,11 @@ Go to an emergency department straight away if you vomit blood, pass black tarry
 
 ### Is cancer contagious?
 
-1. You can't catch cancer from someone by touching, sharing food or looking after them. Some infections, such as HPV or hepatitis B, can raise the risk of certain cancers, but the cancer itself doesn't pass from person to person.
+No. You can't catch cancer from someone by touching, sharing food or looking after them. Some infections, such as HPV or hepatitis B, can raise the risk of certain cancers, but the cancer itself doesn't pass from person to person.
 
 ### Is every lump cancer?
 
-1. Most lumps are benign: cysts, fatty lumps, swollen glands from an infection and so on. But you can't tell by feel alone, so a new or growing lump should always be checked by a doctor.
+No. Most lumps are benign: cysts, fatty lumps, swollen glands from an infection and so on. But you can't tell by feel alone, so a new or growing lump should always be checked by a doctor.
 
 ### Does cancer run in families?
 

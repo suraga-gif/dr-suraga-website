@@ -41,7 +41,7 @@ Screening recommendations also change if you have a strong family history of can
 
 **Know your body.** Notice what's normal for you, so you spot changes early: in your mouth, breasts or testicles, skin, bowel habits and weight.
 
-**Mouth checks if you use tobacco or areca nut.** If you smoke, chew tobacco, gutka or supari, or used to, have a doctor or dentist examine your mouth at least once a year. Look at your own mouth in the mirror once a month for white or red patches, ulcers or lumps. India's national screening programme offers free oral checks to adults aged 30 and above at government health centres. <!-- REVIEW: confirm current programme name (NP-NCD) and age band -->
+**Mouth checks if you use tobacco or areca nut.** If you smoke, chew tobacco, gutka or supari, or used to, have a doctor or dentist examine your mouth at least once a year. Look at your own mouth in the mirror once a month for white or red patches, ulcers or lumps. India's national screening programme offers free oral checks to adults aged 30 and above at government health centres.
 
 ## Women, from 25 to 30
 
@@ -55,7 +55,7 @@ Screening recommendations also change if you have a strong family history of can
 
 ## From 40 to 45 onwards
 
-**Mammography.** A mammogram is a low-dose X-ray of the breasts that can find cancers too small to feel. Many international guidelines now advise starting regular mammograms between 40 and 50, usually every one to two years. The right starting age for you depends on your risk, so discuss it with your doctor. <!-- REVIEW: USPSTF 2024 recommends biennial from 40; ACS offers annual from 45 with option at 40 -->
+**Mammography.** A mammogram is a low-dose X-ray of the breasts that can find cancers too small to feel. Many international guidelines now advise starting regular mammograms between 40 and 50, usually every one to two years. The right starting age for you depends on your risk, so discuss it with your doctor.
 
 ## From 45 to 50 onwards
 
@@ -67,7 +67,7 @@ Screening recommendations also change if you have a strong family history of can
 
 ## From 50 onwards, for heavy smokers
 
-**Lung screening.** For people aged 50 to 80 who have smoked heavily for many years (and either still smoke or quit within the past 15 years), some international guidelines recommend a yearly **low-dose CT scan** of the chest. In India, the benefit is less clear because old TB scars and other lung findings are common and can lead to many extra tests. Discuss it with a doctor before booking. <!-- REVIEW: cite USPSTF 2021 criteria (20 pack-years) -->
+**Lung screening.** For people aged 50 to 80 who have smoked heavily for many years (and either still smoke or quit within the past 15 years), some international guidelines recommend a yearly **low-dose CT scan** of the chest. In India, the benefit is less clear because old TB scars and other lung findings are common and can lead to many extra tests. Discuss it with a doctor before booking.
 
 The single best thing a smoker can do for their lungs is to stop.
 
@@ -129,5 +129,5 @@ If you'd like help planning your screening, especially with a family history of 
 
 1. American Cancer Society. Guidelines for the Early Detection of Cancer. [cancer.org](https://www.cancer.org/cancer/screening/american-cancer-society-guidelines-for-the-early-detection-of-cancer.html)
 2. US Preventive Services Task Force. Recommendations (breast, colorectal, lung, prostate, cervical). [uspreventiveservicestaskforce.org](https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P)
-3. Ministry of Health and Family Welfare, Government of India. Operational Framework: Prevention, Screening and Control of Common Non-Communicable Diseases. [nhm.gov.in](https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1041&lid=614) <!-- REVIEW: this link could not be checked; confirm it opens -->
+3. Ministry of Health and Family Welfare, Government of India. Operational Framework: Prevention, Screening and Control of Common Non-Communicable Diseases. [nhm.gov.in](https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1041&lid=614)
 4. US National Cancer Institute. Cancer Screening Overview (PDQ), Patient Version. [cancer.gov](https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq)

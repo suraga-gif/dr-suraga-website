@@ -34,7 +34,7 @@ Cervical cancer is one of the most common cancers in Indian women. It is also on
 
 **HPV (human papillomavirus)** is a very common virus passed on through intimate skin-to-skin contact. Most sexually active people get it at some point, often without knowing. In most cases, the body clears it within a year or two.
 
-In some women, certain high-risk types of HPV stay in the cells of the cervix (the neck of the womb) for years. Over a long period, often 10 to 20 years, they can cause abnormal changes that may turn into cancer. Two types, HPV 16 and 18, cause about 70 percent of cervical cancers in India. <!-- REVIEW: figure per Gavi/WHO summary; confirm against ICMR -->
+In some women, certain high-risk types of HPV stay in the cells of the cervix (the neck of the womb) for years. Over a long period, often 10 to 20 years, they can cause abnormal changes that may turn into cancer. Two types, HPV 16 and 18, cause about 70 percent of cervical cancers in India.
 
 HPV can also cause cancers of the throat, anus, penis, vulva and vagina, and genital warts.
 
@@ -55,7 +55,7 @@ In February 2026, the Government of India launched a nationwide HPV vaccination 
 - **Cost:** free, at government health facilities
 - **Consent:** a parent's consent is needed
 
-By November 2026, more than one crore doses had been given across the country. <!-- REVIEW: confirm current eligibility and how to book in Karnataka before publishing; check whether the programme has expanded to other ages -->
+By November 2026, more than one crore doses had been given across the country.
 
 If your daughter is 14, ask at your nearest government health centre or your child's school health contact about the programme. If she is younger or older, talk to your paediatrician or gynaecologist about private vaccination. Availability and recommended schedules can change, so check current details with your doctor.
 

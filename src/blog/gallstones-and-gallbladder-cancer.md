@@ -38,7 +38,7 @@ You can live a normal life without a gallbladder. After it's removed, bile flows
 
 ## How common is gallbladder cancer in India?
 
-Gallbladder cancer is rare in many Western countries. In India, it is much more common in the states along the Ganga river plains and in the north-east, including Uttar Pradesh, Bihar, West Bengal and Assam. It affects women about two to three times more often than men. <!-- REVIEW: verify regional pattern and sex ratio against NCRP/ICMR report and year -->
+Gallbladder cancer is rare in many Western countries. In India, it is much more common in the states along the Ganga river plains and in the north-east, including Uttar Pradesh, Bihar, West Bengal and Assam. It affects women about two to three times more often than men.
 
 It is less common in South India, but it does occur, and many people now live and work far from where they grew up.
 
@@ -46,7 +46,7 @@ It is less common in South India, but it does occur, and many people now live an
 
 **Long-term irritation.** Gallstones rub against and inflame the lining of the gallbladder. Years of this irritation and inflammation can lead to changes in the lining cells that, in a small number of people, become cancer. As we explained in our [Understanding cancer series](/blog/series/understanding-cancer/), long-term inflammation can create surroundings that help cancer grow.
 
-**Size and duration matter.** The risk seems higher with larger stones (over about 3 centimetres) and with stones present for many years. <!-- REVIEW: size threshold commonly cited; confirm -->
+**Size and duration matter.** The risk seems higher with larger stones (over about 3 centimetres) and with stones present for many years.
 
 **Most people with stones are fine.** The great majority of people with gallstones never develop gallbladder cancer. But most people who do develop it have had gallstones.
 
@@ -56,7 +56,7 @@ It is less common in South India, but it does occur, and many people now live an
 - **Porcelain gallbladder:** the gallbladder wall becomes hard and calcified from long-term inflammation.
 - **Being female** and **older age**.
 - **Obesity.**
-- **Chronic infection** such as typhoid carriers. <!-- REVIEW: Salmonella typhi carriage association -->
+- **Chronic infection** such as typhoid carriers.
 - **Abnormal joining of the bile and pancreatic ducts**, a condition present from birth.
 - **Family history** of gallbladder cancer.
 

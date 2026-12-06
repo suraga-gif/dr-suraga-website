@@ -52,11 +52,11 @@ Checkpoint inhibitors are now part of standard treatment for several cancers, in
 - Bowel and other cancers with a feature called **MSI-high** or **dMMR**
 - Some lymphomas, and others
 
-The list keeps growing, and immunotherapy is now also used in earlier stages of some cancers, before or after surgery, to lower the chance of recurrence. <!-- REVIEW: keep list general; check against current NCCN indications before publishing -->
+The list keeps growing, and immunotherapy is now also used in earlier stages of some cancers, before or after surgery, to lower the chance of recurrence.
 
 ## Other types of immunotherapy
 
-**CAR-T cell therapy.** A patient's own T cells are collected, modified in a laboratory to recognise their cancer, multiplied and given back. It's used for certain blood cancers, such as some leukaemias, lymphomas and myeloma. India now has its own CAR-T therapy, developed with IIT Bombay and Tata Memorial Centre, which was approved in 2023. <!-- REVIEW: confirm current CAR-T availability and indications in India -->
+**CAR-T cell therapy.** A patient's own T cells are collected, modified in a laboratory to recognise their cancer, multiplied and given back. It's used for certain blood cancers, such as some leukaemias, lymphomas and myeloma. India now has its own CAR-T therapy, developed with IIT Bombay and Tata Memorial Centre, which was approved in 2023.
 
 **Cancer vaccines.** The HPV and hepatitis B vaccines prevent cancers caused by infections. Vaccines that treat existing cancer, including personalised mRNA vaccines, are being tested in clinical trials and are not yet standard care.
 

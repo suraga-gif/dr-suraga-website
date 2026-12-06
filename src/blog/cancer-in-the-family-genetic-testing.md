@@ -41,7 +41,7 @@ According to the US National Cancer Institute, inherited changes play a major ro
 
 ## Common hereditary cancer syndromes
 
-**BRCA1 and BRCA2.** These genes help repair damaged DNA. Inherited faults in them raise the risk of breast cancer (in women and men), ovarian cancer, prostate cancer and pancreatic cancer. Women with a BRCA change have a much higher lifetime risk of breast and ovarian cancer than average. <!-- REVIEW: avoid quoting exact lifetime percentages unless sourced and dated -->
+**BRCA1 and BRCA2.** These genes help repair damaged DNA. Inherited faults in them raise the risk of breast cancer (in women and men), ovarian cancer, prostate cancer and pancreatic cancer. Women with a BRCA change have a much higher lifetime risk of breast and ovarian cancer than average.
 
 **Lynch syndrome.** Caused by faults in DNA repair genes (MLH1, MSH2, MSH6, PMS2 and EPCAM). It raises the risk of bowel cancer, often at a young age, and cancers of the uterus, ovary, stomach, urinary tract and others. It's one of the most common hereditary cancer syndromes.
 
@@ -57,7 +57,7 @@ Consider talking to a doctor about genetic counselling if, on the same side of t
 - **Rare cancers**, such as male breast cancer or ovarian cancer at any age
 - **A known gene change** already found in a relative
 
-People who have already been diagnosed with certain cancers, such as ovarian, pancreatic, male breast, triple-negative breast cancer at a young age, or bowel cancer with specific tumour features, may be offered genetic testing as part of their care. <!-- REVIEW: align with current NCCN testing criteria in general terms -->
+People who have already been diagnosed with certain cancers, such as ovarian, pancreatic, male breast, triple-negative breast cancer at a young age, or bowel cancer with specific tumour features, may be offered genetic testing as part of their care.
 
 [DR. SURAGA: Add a line from your practice about how often patients come in unaware of a strong family pattern until you draw out their family tree.]
 

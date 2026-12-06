@@ -40,7 +40,7 @@ The downside of a large cut is more pain afterwards, a longer hospital stay and 
 
 **Laparoscopic surgery**, often called keyhole surgery, is done through several small cuts, usually between about half a centimetre and a centimetre and a half. The abdomen is gently filled with carbon dioxide gas to create space. A thin telescope with a camera (a laparoscope) shows the inside of the body on a screen, and the surgeon uses long, thin instruments held in their hands.
 
-Laparoscopic surgery has been used for cancer operations for many years, including for the colon, stomach, uterus and others. Large studies have shown that, in experienced hands and in suitable patients, it can remove certain cancers as thoroughly as open surgery, with a faster recovery. <!-- REVIEW: confirm phrasing; supported for colon cancer by trials such as COLOR and CLASICC -->
+Laparoscopic surgery has been used for cancer operations for many years, including for the colon, stomach, uterus and others. Large studies have shown that, in experienced hands and in suitable patients, it can remove certain cancers as thoroughly as open surgery, with a faster recovery.
 
 Its limits: the instruments are straight and don't bend at the tip, the standard camera gives a flat two-dimensional picture, and working in deep, narrow spaces can be technically hard.
 

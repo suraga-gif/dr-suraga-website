@@ -42,7 +42,7 @@ Treating without a biopsy is like taking medicine without knowing the disease. M
 
 For the large majority of cancers, the answer is no, or the risk is so small that it is far outweighed by the benefit of knowing.
 
-There is one real thing behind the fear. Very rarely, a few cancer cells can be left along the track of a biopsy needle. This is called **needle tract seeding**. Studies across many cancer types have found it to be uncommon, and for most tumours it has little or no effect on how well the patient does. <!-- REVIEW: confirm wording against current evidence summaries; avoid quoting a single rate across all cancers -->
+There is one real thing behind the fear. Very rarely, a few cancer cells can be left along the track of a biopsy needle. This is called **needle tract seeding**. Studies across many cancer types have found it to be uncommon, and for most tumours it has little or no effect on how well the patient does.
 
 Doctors also take steps to lower even that small risk:
 

@@ -43,7 +43,7 @@ Alcohol is linked to cancers of the:
 - Colon and rectum
 - Breast, in women
 
-For some of these, even light drinking raises the risk a little. For breast cancer, studies have found a measurable increase in risk starting at around one drink a day. <!-- REVIEW: check against latest WHO/IARC statement (WHO Europe 2023, "no safe level") -->
+For some of these, even light drinking raises the risk a little. For breast cancer, studies have found a measurable increase in risk starting at around one drink a day.
 
 ## How does alcohol cause cancer?
 
@@ -59,7 +59,7 @@ Alcohol also:
 
 No. Beer, wine, whisky, rum, arrack and toddy all contain the same alcohol, called ethanol. What matters is how much alcohol you drink in total, not the form it comes in.
 
-The idea that red wine protects the heart has been widely questioned. Even if there were a small heart benefit, it wouldn't cancel out the cancer risk. No doctor would suggest starting to drink for your health. <!-- REVIEW: wording on cardiovascular evidence -->
+The idea that red wine protects the heart has been widely questioned. Even if there were a small heart benefit, it wouldn't cancel out the cancer risk. No doctor would suggest starting to drink for your health.
 
 ## The tobacco and alcohol combination
 

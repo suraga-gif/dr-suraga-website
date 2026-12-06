@@ -65,7 +65,7 @@ Unlike most causes of cancer, these infections can be prevented with vaccines or
 
 **Sunlight.** Ultraviolet rays cause skin cancer. Darker skin gives some protection, which is why skin cancer is less common in India, but it still happens.
 
-**Air pollution and work exposures.** Long-term exposure to polluted air, and to substances like asbestos, silica, some dyes and chemicals in certain jobs, raises the risk of lung and other cancers. Smoke from cooking on wood or coal fires indoors is also harmful. <!-- REVIEW: consider adding a sentence on indoor biomass smoke from an Indian source (ICMR) -->
+**Air pollution and work exposures.** Long-term exposure to polluted air, and to substances like asbestos, silica, some dyes and chemicals in certain jobs, raises the risk of lung and other cancers. Smoke from cooking on wood or coal fires indoors is also harmful.
 
 ## Genes you inherit
 

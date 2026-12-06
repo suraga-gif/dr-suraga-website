@@ -42,7 +42,7 @@ What is true: a diet high in sugary drinks and sweets can lead to obesity, and o
 
 Many families stop curd or buttermilk during treatment, believing they are "cold" or cause infection. There's no scientific evidence that dairy foods cause cancer to grow or that curd is harmful during treatment.
 
-Curd is a good source of protein and calcium, it's easy to eat when the mouth is sore, and many patients find it soothing. During periods of very low white blood cell counts, your team may advise avoiding unpasteurised milk or homemade foods left out for long. That is about food safety, not about curd itself. <!-- REVIEW: align with local neutropenic diet guidance -->
+Curd is a good source of protein and calcium, it's easy to eat when the mouth is sore, and many patients find it soothing. During periods of very low white blood cell counts, your team may advise avoiding unpasteurised milk or homemade foods left out for long. That is about food safety, not about curd itself.
 
 ## Myth 3: "No non-veg during chemotherapy"
 
@@ -60,7 +60,7 @@ Papaya leaf extract is widely used in India, especially to raise platelet counts
 
 None of these has been shown in good-quality human studies to cure cancer or replace treatment. Some show interesting effects in laboratory experiments, but many substances kill cancer cells in a dish without working in people.
 
-**Interactions are the bigger worry.** Some herbs and supplements can change how chemotherapy is processed by the liver, raise the risk of bleeding before surgery, or affect blood counts. High doses of turmeric, for example, can thin the blood and interact with some medicines. <!-- REVIEW: keep specific interaction claims cautious -->
+**Interactions are the bigger worry.** Some herbs and supplements can change how chemotherapy is processed by the liver, raise the risk of bleeding before surgery, or affect blood counts. High doses of turmeric, for example, can thin the blood and interact with some medicines.
 
 This doesn't mean you can never have turmeric in your sambar. Normal cooking amounts are fine. But **tell your doctor about every supplement, kadha, powder or tonic** you are taking, including Ayurvedic, Siddha, Unani and homeopathic products.
 

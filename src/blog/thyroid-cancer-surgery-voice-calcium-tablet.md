@@ -53,13 +53,13 @@ There are two main options:
 
 **Neck dissection.** If cancer has spread to lymph nodes in the neck, these are removed in the same operation. For selected patients, robotic approaches through hidden cuts below the collarbone or in the armpit can avoid a visible neck scar. See [RIA-MIND](/robotic-surgery/ria-mind/) for one such technique.
 
-Your surgeon will recommend the option that balances removing the cancer with keeping side effects low. <!-- REVIEW: extent-of-surgery thresholds per ATA 2015 / updated guidance; keep general -->
+Your surgeon will recommend the option that balances removing the cancer with keeping side effects low.
 
 ## Will my voice change?
 
 Two small nerves run very close to the thyroid. The main one, the **recurrent laryngeal nerve**, moves the vocal cord on its side. Surgeons take great care to find and protect these nerves, and many use a nerve monitor during surgery.
 
-Even so, the voice may be **hoarse, weak or tire easily** for a while after surgery. This is usually because the nerve has been stretched or bruised, and it recovers over weeks to a few months. Permanent nerve damage is uncommon in experienced hands. <!-- REVIEW: avoid quoting rates unless sourced -->
+Even so, the voice may be **hoarse, weak or tire easily** for a while after surgery. This is usually because the nerve has been stretched or bruised, and it recovers over weeks to a few months. Permanent nerve damage is uncommon in experienced hands.
 
 Singers, teachers and others who rely on their voice should mention it before surgery, so the team can plan and arrange speech therapy if needed.
 

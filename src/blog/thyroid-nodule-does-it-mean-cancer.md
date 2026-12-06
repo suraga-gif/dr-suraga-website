@@ -65,11 +65,11 @@ Having one of these doesn't mean you have cancer. It means the nodule deserves a
 
 **Thyroid blood test (TSH).** This checks whether your thyroid is making too much or too little hormone. Nodules that make too much hormone are rarely cancerous, so this result helps decide the next step.
 
-**Ultrasound of the neck.** This is the most useful test. It shows the size of the nodule and what it looks like inside. Features such as very irregular edges, tiny bright specks (microcalcifications) or a nodule that is taller than it is wide raise suspicion. Many radiologists now give a score, often called a **TI-RADS** score, that summarises how concerning the nodule looks. <!-- REVIEW: confirm TI-RADS is the scoring system commonly reported by radiologists in Bengaluru (some use ATA patterns) -->
+**Ultrasound of the neck.** This is the most useful test. It shows the size of the nodule and what it looks like inside. Features such as very irregular edges, tiny bright specks (microcalcifications) or a nodule that is taller than it is wide raise suspicion. Many radiologists now give a score, often called a **TI-RADS** score, that summarises how concerning the nodule looks.
 
 **FNAC (fine needle aspiration cytology).** If the ultrasound looks suspicious, or the nodule is above a certain size, a very thin needle is used to draw out a few cells for testing. It's done in the clinic, often with ultrasound guidance, and takes a few minutes. Most people feel only a pinch, similar to a blood test. No stitches are needed, and you can go home straight away.
 
-**Understanding the FNAC report.** Results are usually reported in one of six categories (the Bethesda system), ranging from clearly harmless to clearly cancer. Some results fall in the middle and are called "indeterminate". These may need a repeat FNAC, further testing, or sometimes surgery to remove the nodule and look at it fully. <!-- REVIEW: check the brief description of Bethesda categories -->
+**Understanding the FNAC report.** Results are usually reported in one of six categories (the Bethesda system), ranging from clearly harmless to clearly cancer. Some results fall in the middle and are called "indeterminate". These may need a repeat FNAC, further testing, or sometimes surgery to remove the nodule and look at it fully.
 
 ## A common misunderstanding: "The needle test will spread the cancer"
 
