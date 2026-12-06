@@ -1,28 +1,38 @@
 ---
+description: >-
+  Does a biopsy spread cancer? Learn why this common fear is mostly a myth, how
+  doctors keep the risk very low, and why delaying a biopsy causes more harm.
+pillar: E. Diagnosis and staging
+primary_keyword: does biopsy spread cancer
+awareness_event: none
 title: Does a biopsy or surgery make cancer spread?
 date: 2026-12-10
+summary: >-
+  Many families delay a biopsy because they fear it will make cancer spread.
+  Here is what the evidence says, and why waiting is usually the bigger risk.
 category: Patient guides
 series: Myth busters
-summary: Many families delay a biopsy because they fear it will make cancer spread. Here is what the evidence says, and why waiting is usually the bigger risk.
-description: "Does a biopsy spread cancer? Learn why this common fear is mostly a myth, how doctors keep the risk very low, and why delaying a biopsy causes more harm."
 cover: /uploads/images/cover-does-biopsy-or-surgery-make-cancer-spread.jpg
-coverAlt: "Illustrated cover showing the title, Does a biopsy make cancer spread?: Myth vs fact"
+coverAlt: >-
+  Illustrated cover showing the title, Does a biopsy make cancer spread?: Myth
+  vs fact
+takeaways:
+  - A biopsy is the only way to confirm cancer and plan the right treatment.
+  - >-
+    The risk of a biopsy spreading cancer is very small, and doctors use
+    techniques to keep it that way.
+  - >-
+    Cancer that seems to "spread after surgery" was usually already present in
+    tiny amounts before.
+  - Delaying a biopsy out of fear gives the cancer time to grow.
 tags:
   - biopsy
   - cancer myths
   - cancer spread
   - surgery
   - diagnosis
-takeaways:
-  - A biopsy is the only way to confirm cancer and plan the right treatment.
-  - The risk of a biopsy spreading cancer is very small, and doctors use techniques to keep it that way.
-  - Cancer that seems to "spread after surgery" was usually already present in tiny amounts before.
-  - Delaying a biopsy out of fear gives the cancer time to grow.
 instagram: ""
-pillar: E. Diagnosis and staging
-primary_keyword: does biopsy spread cancer
-awareness_event: none
-draft: true
+draft: false
 ---
 "Doctor, if you put a needle in it, won't it spread?" Cancer surgeons hear some version of this question all the time. Sometimes it's the patient asking. More often it's a family member, who has heard from a relative or a neighbour that "it was fine until they cut it open".
 
