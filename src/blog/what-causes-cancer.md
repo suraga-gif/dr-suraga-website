@@ -1,13 +1,34 @@
 ---
-title: "What causes cancer? Genes, habits, infections and chance"
+description: >-
+  What causes cancer? Learn how tobacco, areca nut, infections, alcohol, diet,
+  inherited genes and ageing damage DNA, and which risks you can actually lower.
+pillar: A. Prevention and risk reduction
+primary_keyword: what causes cancer
+awareness_event: none
+title: What causes cancer? Genes, habits, infections and chance
 date: 2026-12-14
+summary: >-
+  Cancer comes from damage to a cell's DNA. Some of that damage we can avoid,
+  some we inherit and some is simply chance. Here is what is known, with a focus
+  on causes common in India.
 category: Prevention and screening
 series: Understanding cancer
 seriesPart: 2
-summary: Cancer comes from damage to a cell's DNA. Some of that damage we can avoid, some we inherit and some is simply chance. Here is what is known, with a focus on causes common in India.
-description: "What causes cancer? Learn how tobacco, areca nut, infections, alcohol, diet, inherited genes and ageing damage DNA, and which risks you can actually lower."
 cover: /uploads/images/cover-what-causes-cancer.jpg
-coverAlt: "Illustrated cover showing the title, What causes cancer?: Genes, habits, infections and chance"
+coverAlt: >-
+  Illustrated cover showing the title, What causes cancer?: Genes, habits,
+  infections and chance
+takeaways:
+  - Cancer is caused by damage to DNA that builds up over time.
+  - >-
+    In India, tobacco in all forms, areca nut, alcohol and some infections are
+    among the biggest causes you can do something about.
+  - >-
+    Only a small share of cancers come from faulty genes passed down in
+    families.
+  - >-
+    Some cancers happen through chance copying errors, so getting cancer is not
+    a sign that someone did something wrong.
 tags:
   - causes of cancer
   - cancer risk factors
@@ -15,16 +36,8 @@ tags:
   - areca nut
   - HPV
   - hepatitis B
-takeaways:
-  - Cancer is caused by damage to DNA that builds up over time.
-  - In India, tobacco in all forms, areca nut, alcohol and some infections are among the biggest causes you can do something about.
-  - Only a small share of cancers come from faulty genes passed down in families.
-  - Some cancers happen through chance copying errors, so getting cancer is not a sign that someone did something wrong.
 instagram: ""
-pillar: A. Prevention and risk reduction
-primary_keyword: what causes cancer
-awareness_event: none
-draft: true
+draft: false
 ---
 "Why did this happen to me?" is one of the first questions people ask after a cancer diagnosis. Many look for one cause: something they ate, a past injury, stress, or even bad luck in the stars. Families sometimes blame themselves.
 
@@ -73,8 +86,6 @@ Some people are born with a faulty gene that greatly raises their risk. Examples
 
 These inherited faults are behind only a small proportion of cancers, roughly 5 to 10 percent according to the US National Cancer Institute. Clues that a family may carry one include several close relatives with the same or related cancers, cancer at a young age (under about 50), or one person with more than one cancer. A later article covers when genetic testing makes sense.
 
-[DR. SURAGA: Add a line from your practice about how often patients assume their cancer must be inherited, and what you tell them.]
-
 ## Ageing and plain chance
 
 Every time a cell divides, there's a small chance of a copying error. Over a lifetime, the body makes an enormous number of cell divisions, so errors accumulate even in people with the healthiest habits. This is the main reason cancer becomes more common with age.
@@ -115,7 +126,7 @@ Not necessarily. Most cancers are not inherited. Your risk may be somewhat highe
 
 ### Can a healthy lifestyle guarantee I won't get cancer?
 
-No. It lowers your risk a lot, but it can't remove it, because some cancers come from chance errors. Screening adds another layer of protection.
+1. It lowers your risk a lot, but it can't remove it, because some cancers come from chance errors. Screening adds another layer of protection.
 
 ## Talk to a specialist
 
