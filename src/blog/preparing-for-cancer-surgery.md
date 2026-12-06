@@ -5,8 +5,8 @@ category: Patient guides
 series: Surgery explained
 summary: The weeks before an operation are not just waiting time. Simple steps at home can help you recover faster and more safely. Here is a practical checklist.
 description: "Preparing for cancer surgery: how walking, breathing exercises, food, stopping tobacco and planning at home in the weeks before can help you recover faster."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-preparing-for-cancer-surgery.jpg
+coverAlt: "Illustrated cover showing the title, Preparing for cancer surgery: The weeks before"
 tags:
   - cancer surgery
   - preparing for surgery

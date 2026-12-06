@@ -5,8 +5,8 @@ category: Prevention and screening
 series: Advances in cancer care
 summary: A small share of cancers run in families because of an inherited gene change. Here is how to tell when your family history is worth a closer look, what genetic testing involves, and what the results mean.
 description: "Hereditary cancer and genetic testing explained: BRCA, Lynch syndrome, family history warning signs, genetic counselling, what results mean and how they help your family."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-cancer-in-the-family-genetic-testing.jpg
+coverAlt: "Illustrated cover showing the title, Cancer in the family: When should you consider genetic testing?"
 tags:
   - genetic testing for cancer
   - hereditary cancer

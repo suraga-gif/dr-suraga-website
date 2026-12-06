@@ -6,8 +6,8 @@ series: Understanding cancer
 seriesPart: 5
 summary: Even after successful surgery or treatment, cancer sometimes returns. Here is why that happens, what doctors do to lower the risk, and why follow-up visits matter.
 description: "Why does cancer come back after surgery or chemotherapy? Learn about hidden cancer cells, dormancy and resistance, how doctors lower recurrence risk, and follow-up."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-why-can-cancer-come-back-after-treatment.jpg
+coverAlt: "Illustrated cover showing the title, Why can cancer come back?: After treatment"
 tags:
   - cancer recurrence
   - cancer coming back

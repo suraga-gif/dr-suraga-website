@@ -5,8 +5,8 @@ category: Patient guides
 series: Cancer awareness
 summary: World Cancer Day falls on 4 February, and this year's theme is people-centred care. Here is why your cancer and your treatment plan are personal, and how you and your family can take part in decisions.
 description: "World Cancer Day 2027 and the United by Unique theme: why every cancer and every patient is different, what personalised care means, and questions to ask your doctor."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-world-cancer-day-no-two-cancers-are-the-same.jpg
+coverAlt: "Illustrated cover showing the title, World Cancer Day: No two cancers, or two patients, are the same"
 tags:
   - World Cancer Day
   - United by Unique

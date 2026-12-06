@@ -6,8 +6,8 @@ series: Understanding cancer
 seriesPart: 3
 summary: Scientists describe a set of abilities that every cancer cell picks up, called the hallmarks of cancer. This part explains the first four in everyday language, and how they shape modern treatment.
 description: "Hallmarks of cancer explained simply: why cancer cells keep dividing, ignore stop signals, refuse to die and never age, and how treatments target these faults."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-why-cancer-cells-dont-stop-growing.jpg
+coverAlt: "Illustrated cover showing the title, Why cancer cells don't stop growing: The hallmarks of cancer, simply explained"
 tags:
   - hallmarks of cancer
   - cancer cells

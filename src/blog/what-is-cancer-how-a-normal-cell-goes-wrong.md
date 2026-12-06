@@ -6,8 +6,8 @@ series: Understanding cancer
 seriesPart: 1
 summary: Cancer starts with one cell that stops following the body's rules. Here is what that means, in plain words, and why it matters for how cancer is found and treated.
 description: "What is cancer? A plain-language explanation of how a normal cell turns into a cancer cell, why tumours form, and why cancer is not one single disease."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-what-is-cancer-how-a-normal-cell-goes-wrong.jpg
+coverAlt: "Illustrated cover showing the title, What is cancer, really?: How a normal cell goes wrong"
 tags:
   - what is cancer
   - cancer cells

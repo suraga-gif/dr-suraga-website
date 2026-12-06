@@ -6,8 +6,8 @@ series: Understanding cancer
 seriesPart: 2
 summary: Cancer comes from damage to a cell's DNA. Some of that damage we can avoid, some we inherit and some is simply chance. Here is what is known, with a focus on causes common in India.
 description: "What causes cancer? Learn how tobacco, areca nut, infections, alcohol, diet, inherited genes and ageing damage DNA, and which risks you can actually lower."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-what-causes-cancer.jpg
+coverAlt: "Illustrated cover showing the title, What causes cancer?: Genes, habits, infections and chance"
 tags:
   - causes of cancer
   - cancer risk factors

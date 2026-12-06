@@ -5,8 +5,8 @@ category: Head and neck
 series: Cancer awareness
 summary: If you've been told you need thyroid surgery for cancer, you probably have questions about your voice, your calcium levels and taking a tablet for life. Here is what to expect, before and after.
 description: "Thyroid cancer surgery explained: total vs half thyroidectomy, effects on voice and calcium, thyroxine tablets, radioactive iodine, recovery time and follow-up."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-thyroid-cancer-surgery-voice-calcium-tablet.jpg
+coverAlt: "Illustrated cover showing the title, Thyroid cancer surgery: Your voice, calcium and the daily tablet"
 tags:
   - thyroid cancer surgery
   - thyroidectomy

@@ -5,8 +5,8 @@ category: Gynaecological cancers
 series: Know your cancer
 summary: Ovarian cancer often causes vague symptoms like bloating and feeling full quickly, which are easy to blame on gas or age. Here is what to watch for and when to get checked.
 description: "Ovarian cancer symptoms are easy to miss: bloating, early fullness, pelvic pain and urinary changes. Learn the warning signs, risk factors and tests in plain language."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-ovarian-cancer-symptoms-women-ignore.jpg
+coverAlt: "Illustrated cover showing the title, Ovarian cancer: The quiet symptoms women brush aside"
 tags:
   - ovarian cancer
   - ovarian cancer symptoms

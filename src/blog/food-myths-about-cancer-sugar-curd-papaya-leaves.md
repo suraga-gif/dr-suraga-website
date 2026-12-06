@@ -5,8 +5,8 @@ category: Patient guides
 series: Myth busters
 summary: Families hear a lot of food advice after a cancer diagnosis, from cutting out sugar to drinking papaya leaf juice. Here is what the evidence says about the most common food myths.
 description: "Does sugar feed cancer? Should you avoid curd or non-veg during treatment? A doctor explains common Indian food myths about cancer and what to eat instead."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-food-myths-about-cancer-sugar-curd-papaya-leaves.jpg
+coverAlt: "Illustrated cover showing the title, Sugar, curd and papaya leaves: Food myths about cancer"
 tags:
   - cancer diet myths
   - sugar and cancer

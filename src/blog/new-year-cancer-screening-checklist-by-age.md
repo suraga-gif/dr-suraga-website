@@ -5,8 +5,8 @@ category: Prevention and screening
 series: Prevention and screening
 summary: Screening finds cancer early, or even before it starts, in people who feel perfectly well. Here is a simple age-by-age checklist to talk over with your doctor this year.
 description: "Cancer screening checklist by age for adults in India: cervical, breast, oral, bowel, lung, prostate and liver checks, who needs them, and how often to go."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-new-year-cancer-screening-checklist-by-age.jpg
+coverAlt: "Illustrated cover showing the title, Your New Year cancer screening checklist: By age"
 tags:
   - cancer screening
   - health check-up

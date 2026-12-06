@@ -5,8 +5,8 @@ category: Prevention and screening
 series: Prevention and screening
 summary: Alcohol raises the risk of at least seven cancers, and the risk starts at low levels. Here is what the evidence says, and what it means for the drinks at this year's parties.
 description: "Does alcohol cause cancer? Learn which cancers alcohol is linked to, why no amount is risk-free, why tobacco makes it worse, and practical ways to cut down."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-alcohol-and-cancer-is-any-amount-safe.jpg
+coverAlt: "Illustrated cover showing the title, Alcohol and cancer: Is any amount safe?"
 tags:
   - alcohol and cancer
   - drinking

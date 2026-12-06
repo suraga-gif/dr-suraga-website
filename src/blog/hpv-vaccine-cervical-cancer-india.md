@@ -5,8 +5,8 @@ category: Gynaecological cancers
 series: Cancer awareness
 summary: Cervical cancer is one of the few cancers a vaccine can largely prevent. Here is how the HPV vaccine works, who should get it, and what India's free vaccination drive for girls means for your family.
 description: "HPV vaccine in India explained: how it prevents cervical cancer, the free single-dose drive for 14-year-old girls, safety, the right age, and why screening still matters."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-hpv-vaccine-cervical-cancer-india.jpg
+coverAlt: "Illustrated cover showing the title, HPV vaccine: Protecting your child from cervical cancer"
 tags:
   - HPV vaccine
   - cervical cancer

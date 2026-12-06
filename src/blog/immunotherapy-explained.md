@@ -5,8 +5,8 @@ category: Patient guides
 series: Advances in cancer care
 summary: Immunotherapy has changed treatment for several cancers by helping the immune system recognise and attack cancer cells. Here is how it works, who it helps, its side effects and its limits.
 description: "What is cancer immunotherapy? A simple guide to checkpoint inhibitors, CAR-T and vaccines, which cancers it helps, side effects, cost questions and what it can't do."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-immunotherapy-explained.jpg
+coverAlt: "Illustrated cover showing the title, Immunotherapy explained: Helping your immune system fight cancer"
 tags:
   - immunotherapy
   - checkpoint inhibitors

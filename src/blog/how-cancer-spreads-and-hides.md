@@ -6,8 +6,8 @@ series: Understanding cancer
 seriesPart: 4
 summary: A cancer becomes dangerous when it builds its own blood supply, invades nearby tissue, travels to other organs and hides from the immune system. Here is how each step works, in plain words.
 description: "How does cancer spread? A simple guide to metastasis, lymph nodes, new blood vessels and how cancer hides from the immune system, and what it means for staging."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-how-cancer-spreads-and-hides.jpg
+coverAlt: "Illustrated cover showing the title, How cancer spreads: And hides from the body's defences"
 tags:
   - how cancer spreads
   - metastasis

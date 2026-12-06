@@ -5,8 +5,8 @@ category: Pancreas and bile duct
 series: Know your cancer
 summary: Gallbladder cancer is unusually common in parts of India, and gallstones are its biggest risk factor. Here is what that means for people with stones, which symptoms matter, and why the gallbladder report after surgery is important.
 description: "Can gallstones cause gallbladder cancer? Learn about the link, who is at higher risk in India, warning signs like jaundice, and when gallbladder removal is advised."
-cover: ""
-coverAlt: ""
+cover: /uploads/images/cover-gallstones-and-gallbladder-cancer.jpg
+coverAlt: "Illustrated cover showing the title, Gallstones and gallbladder cancer: What's the link?"
 tags:
   - gallbladder cancer
   - gallstones
