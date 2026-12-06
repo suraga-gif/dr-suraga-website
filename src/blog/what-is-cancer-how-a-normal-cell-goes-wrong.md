@@ -1,6 +1,6 @@
 ---
 title: "What is cancer, really? How a normal cell goes wrong"
-date: 2026-12-10
+date: 2026-12-07
 category: Patient guides
 series: Understanding cancer
 seriesPart: 1

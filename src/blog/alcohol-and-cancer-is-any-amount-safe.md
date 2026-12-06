@@ -1,6 +1,6 @@
 ---
 title: "Alcohol and cancer: is any amount safe?"
-date: 2026-12-24
+date: 2026-12-21
 category: Prevention and screening
 series: Prevention and screening
 summary: Alcohol raises the risk of at least seven cancers, and the risk starts at low levels. Here is what the evidence says, and what it means for the drinks at this year's parties.

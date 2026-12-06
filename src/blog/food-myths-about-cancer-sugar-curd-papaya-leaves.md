@@ -1,6 +1,6 @@
 ---
 title: "Sugar, curd and papaya leaves: food myths about cancer"
-date: 2027-01-28
+date: 2027-01-25
 category: Patient guides
 series: Myth busters
 summary: Families hear a lot of food advice after a cancer diagnosis, from cutting out sugar to drinking papaya leaf juice. Here is what the evidence says about the most common food myths.

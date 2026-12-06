@@ -1,6 +1,6 @@
 ---
 title: "Thyroid nodule found: does it mean cancer?"
-date: 2027-01-04
+date: 2026-12-31
 category: Head and neck
 series: Cancer awareness
 summary: Thyroid nodules are very common and most are harmless. Here is how doctors work out which ones need attention, from the ultrasound to the FNAC report.

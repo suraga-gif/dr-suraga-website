@@ -1,6 +1,6 @@
 ---
 title: Does a biopsy or surgery make cancer spread?
-date: 2026-12-14
+date: 2026-12-10
 category: Patient guides
 series: Myth busters
 summary: Many families delay a biopsy because they fear it will make cancer spread. Here is what the evidence says, and why waiting is usually the bigger risk.

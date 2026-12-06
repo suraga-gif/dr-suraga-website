@@ -1,6 +1,6 @@
 ---
 title: "Thyroid cancer surgery: your voice, calcium and the daily tablet"
-date: 2027-01-25
+date: 2027-01-21
 category: Head and neck
 series: Cancer awareness
 summary: If you've been told you need thyroid surgery for cancer, you probably have questions about your voice, your calcium levels and taking a tablet for life. Here is what to expect, before and after.

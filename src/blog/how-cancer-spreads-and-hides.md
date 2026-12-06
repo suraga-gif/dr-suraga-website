@@ -1,6 +1,6 @@
 ---
 title: "How cancer spreads and hides from the body's defences"
-date: 2027-01-14
+date: 2027-01-11
 category: Patient guides
 series: Understanding cancer
 seriesPart: 4

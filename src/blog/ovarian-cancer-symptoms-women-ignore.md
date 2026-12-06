@@ -1,6 +1,6 @@
 ---
 title: "Ovarian cancer: the quiet symptoms women brush aside"
-date: 2027-01-18
+date: 2027-01-14
 category: Gynaecological cancers
 series: Know your cancer
 summary: Ovarian cancer often causes vague symptoms like bloating and feeling full quickly, which are easy to blame on gas or age. Here is what to watch for and when to get checked.

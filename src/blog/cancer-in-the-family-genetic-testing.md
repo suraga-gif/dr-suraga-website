@@ -1,6 +1,6 @@
 ---
 title: "Cancer in the family: when should you consider genetic testing?"
-date: 2027-02-11
+date: 2027-02-08
 category: Prevention and screening
 series: Advances in cancer care
 summary: A small share of cancers run in families because of an inherited gene change. Here is how to tell when your family history is worth a closer look, what genetic testing involves, and what the results mean.

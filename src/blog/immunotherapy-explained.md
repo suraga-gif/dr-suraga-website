@@ -1,6 +1,6 @@
 ---
 title: "Immunotherapy explained: helping your immune system fight cancer"
-date: 2027-02-04
+date: 2027-02-01
 category: Patient guides
 series: Advances in cancer care
 summary: Immunotherapy has changed treatment for several cancers by helping the immune system recognise and attack cancer cells. Here is how it works, who it helps, its side effects and its limits.
@@ -24,7 +24,7 @@ primary_keyword: what is immunotherapy
 awareness_event: World Cancer Day (4 February)
 draft: true
 ---
-Today is World Cancer Day, and it's a good day to look at one of the biggest changes in cancer treatment over the last fifteen years. Patients and families often come in having read about **immunotherapy**. Some hear it described as a miracle cure. Others are told it's only for the very rich, or only a last resort.
+World Cancer Day is on 4 February, and it's a good time to look at one of the biggest changes in cancer treatment over the last fifteen years. Patients and families often come in having read about **immunotherapy**. Some hear it described as a miracle cure. Others are told it's only for the very rich, or only a last resort.
 
 Neither is quite right. Immunotherapy has given long-lasting control, sometimes for years, to some people with cancers that used to have few options. It also has real limits and side effects. This article explains what immunotherapy is, how it works and who it may help.
 

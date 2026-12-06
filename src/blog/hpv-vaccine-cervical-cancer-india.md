@@ -1,6 +1,6 @@
 ---
 title: "HPV vaccine: protecting your child from cervical cancer"
-date: 2026-12-28
+date: 2026-12-24
 category: Gynaecological cancers
 series: Cancer awareness
 summary: Cervical cancer is one of the few cancers a vaccine can largely prevent. Here is how the HPV vaccine works, who should get it, and what India's free vaccination drive for girls means for your family.

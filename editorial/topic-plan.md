@@ -4,31 +4,31 @@ Updated: 2026-12-06. Publishing rhythm: **two articles a week, every Monday and 
 
 Articles are grouped into **series** (field `series`) as well as the body-part `category`, so readers can browse by theme: Understanding cancer (numbered, `seriesPart`), Cancer awareness, Know your cancer, Prevention and screening, Surgery explained, Myth busters, Advances in cancer care.
 
-## Drafted (10 Dec 2026 to 11 Feb 2027)
+## Drafted (7 Dec 2026 to 8 Feb 2027)
 
 | Date | Article | Series |
 |---|---|---|
-| Thu 10 Dec | What is cancer, really? How a normal cell goes wrong | Understanding cancer 1 |
-| Mon 14 Dec | Does a biopsy or surgery make cancer spread? | Myth busters |
-| Thu 17 Dec | What causes cancer? Genes, habits, infections and chance | Understanding cancer 2 |
-| Mon 21 Dec | Laparoscopic or robotic cancer surgery: what's the difference? | Surgery explained |
-| Thu 24 Dec | Alcohol and cancer: is any amount safe? | Prevention and screening |
-| Mon 28 Dec | HPV vaccine: protecting your child from cervical cancer | Cancer awareness (Cervical, Jan) |
-| Thu 31 Dec | Your New Year cancer screening checklist, by age | Prevention and screening |
-| Mon 4 Jan | Thyroid nodule found: does it mean cancer? (Nov draft, moved) | Cancer awareness (Thyroid, Jan) |
-| Thu 7 Jan | Why cancer cells don't stop growing | Understanding cancer 3 |
-| Mon 11 Jan | Preparing for cancer surgery: the weeks before (Nov draft, moved) | Surgery explained |
-| Thu 14 Jan | How cancer spreads and hides from the body's defences | Understanding cancer 4 |
-| Mon 18 Jan | Ovarian cancer: the quiet symptoms women brush aside | Know your cancer |
-| Thu 21 Jan | Why can cancer come back after treatment? | Understanding cancer 5 |
-| Mon 25 Jan | Thyroid cancer surgery: your voice, calcium and the daily tablet | Cancer awareness (Thyroid, Jan) |
-| Thu 28 Jan | Sugar, curd and papaya leaves: food myths about cancer | Myth busters |
-| Mon 1 Feb | World Cancer Day: why no two cancers, or two patients, are the same | Cancer awareness (4 Feb) |
-| Thu 4 Feb | Immunotherapy explained | Advances in cancer care |
-| Mon 8 Feb | Gallstones and gallbladder cancer: what's the link? | Know your cancer |
-| Thu 11 Feb | Cancer in the family: when should you consider genetic testing? | Advances in cancer care |
+| Mon 7 Dec | What is cancer, really? How a normal cell goes wrong | Understanding cancer 1 |
+| Thu 10 Dec | Does a biopsy or surgery make cancer spread? | Myth busters |
+| Mon 14 Dec | What causes cancer? Genes, habits, infections and chance | Understanding cancer 2 |
+| Thu 17 Dec | Laparoscopic or robotic cancer surgery: what's the difference? | Surgery explained |
+| Mon 21 Dec | Alcohol and cancer: is any amount safe? | Prevention and screening |
+| Thu 24 Dec | HPV vaccine: protecting your child from cervical cancer | Cancer awareness (Cervical, Jan) |
+| Mon 28 Dec | Your New Year cancer screening checklist, by age | Prevention and screening |
+| Thu 31 Dec | Thyroid nodule found: does it mean cancer? (Nov draft, moved) | Cancer awareness (Thyroid, Jan) |
+| Mon 4 Jan | Why cancer cells don't stop growing | Understanding cancer 3 |
+| Thu 7 Jan | Preparing for cancer surgery: the weeks before (Nov draft, moved) | Surgery explained |
+| Mon 11 Jan | How cancer spreads and hides from the body's defences | Understanding cancer 4 |
+| Thu 14 Jan | Ovarian cancer: the quiet symptoms women brush aside | Know your cancer |
+| Mon 18 Jan | Why can cancer come back after treatment? | Understanding cancer 5 |
+| Thu 21 Jan | Thyroid cancer surgery: your voice, calcium and the daily tablet | Cancer awareness (Thyroid, Jan) |
+| Mon 25 Jan | Sugar, curd and papaya leaves: food myths about cancer | Myth busters |
+| Thu 28 Jan | World Cancer Day: why no two cancers, or two patients, are the same | Cancer awareness (4 Feb) |
+| Mon 1 Feb | Immunotherapy explained | Advances in cancer care |
+| Thu 4 Feb | Gallstones and gallbladder cancer: what's the link? | Know your cancer |
+| Mon 8 Feb | Cancer in the family: when should you consider genetic testing? | Advances in cancer care |
 
-## Next (from mid-February 2027)
+## Next (from 11 February 2027)
 
 Pillars still thin: **J (palliative care)**, **I (survivorship)**, **E (tests and scans)**.
 

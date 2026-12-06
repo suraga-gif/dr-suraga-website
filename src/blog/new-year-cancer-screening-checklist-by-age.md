@@ -1,6 +1,6 @@
 ---
 title: Your New Year cancer screening checklist, by age
-date: 2026-12-31
+date: 2026-12-28
 category: Prevention and screening
 series: Prevention and screening
 summary: Screening finds cancer early, or even before it starts, in people who feel perfectly well. Here is a simple age-by-age checklist to talk over with your doctor this year.

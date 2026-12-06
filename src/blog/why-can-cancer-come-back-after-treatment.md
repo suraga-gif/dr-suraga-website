@@ -1,6 +1,6 @@
 ---
 title: Why can cancer come back after treatment?
-date: 2027-01-21
+date: 2027-01-18
 category: Patient guides
 series: Understanding cancer
 seriesPart: 5

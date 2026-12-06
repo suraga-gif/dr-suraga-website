@@ -1,6 +1,6 @@
 ---
 title: "What causes cancer? Genes, habits, infections and chance"
-date: 2026-12-17
+date: 2026-12-14
 category: Prevention and screening
 series: Understanding cancer
 seriesPart: 2

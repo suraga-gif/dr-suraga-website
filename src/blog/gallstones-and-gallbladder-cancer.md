@@ -1,6 +1,6 @@
 ---
 title: "Gallstones and gallbladder cancer: what's the link?"
-date: 2027-02-08
+date: 2027-02-04
 category: Pancreas and bile duct
 series: Know your cancer
 summary: Gallbladder cancer is unusually common in parts of India, and gallstones are its biggest risk factor. Here is what that means for people with stones, which symptoms matter, and why the gallbladder report after surgery is important.

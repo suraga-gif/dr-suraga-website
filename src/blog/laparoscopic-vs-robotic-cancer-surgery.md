@@ -1,6 +1,6 @@
 ---
 title: "Laparoscopic or robotic cancer surgery: what's the difference?"
-date: 2026-12-21
+date: 2026-12-17
 category: Robotic surgery
 series: Surgery explained
 summary: Both are keyhole operations done through small cuts. Here is how laparoscopic and robotic surgery differ, what they have in common, and how surgeons decide which one suits you.
