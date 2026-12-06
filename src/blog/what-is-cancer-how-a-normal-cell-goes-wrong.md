@@ -1,29 +1,42 @@
 ---
-title: "What is cancer, really? How a normal cell goes wrong"
+description: >-
+  What is cancer? A plain-language explanation of how a normal cell turns into a
+  cancer cell, why tumours form, and why cancer is not one single disease.
+pillar: K. Special topics
+primary_keyword: what is cancer
+awareness_event: none
+title: What is cancer, really? How a normal cell goes wrong!
 date: 2026-12-07
+summary: >-
+  Cancer starts with one cell that stops following the body's rules. Here is
+  what that means, in plain words, and why it matters for how cancer is found
+  and treated.
 category: Patient guides
 series: Understanding cancer
 seriesPart: 1
-summary: Cancer starts with one cell that stops following the body's rules. Here is what that means, in plain words, and why it matters for how cancer is found and treated.
-description: "What is cancer? A plain-language explanation of how a normal cell turns into a cancer cell, why tumours form, and why cancer is not one single disease."
 cover: /uploads/images/cover-what-is-cancer-how-a-normal-cell-goes-wrong.jpg
-coverAlt: "Illustrated cover showing the title, What is cancer, really?: How a normal cell goes wrong"
+coverAlt: >-
+  Illustrated cover showing the title, What is cancer, really?: How a normal
+  cell goes wrong
+takeaways:
+  - >-
+    Cancer begins when changes in a cell's DNA make it ignore the normal rules
+    for growing and dying.
+  - >-
+    It usually takes many such changes, built up over years, before a cell
+    becomes a cancer.
+  - Not every lump is cancer. Benign tumours grow but do not invade or spread.
+  - >-
+    Cancer is many different diseases, so the type and stage decide the
+    treatment.
 tags:
   - what is cancer
   - cancer cells
   - DNA
   - tumour
   - understanding cancer
-takeaways:
-  - Cancer begins when changes in a cell's DNA make it ignore the normal rules for growing and dying.
-  - It usually takes many such changes, built up over years, before a cell becomes a cancer.
-  - Not every lump is cancer. Benign tumours grow but do not invade or spread.
-  - Cancer is many different diseases, so the type and stage decide the treatment.
 instagram: ""
-pillar: K. Special topics
-primary_keyword: what is cancer
-awareness_event: none
-draft: true
+draft: false
 ---
 After a diagnosis is explained, one of the most common next questions is a simple one: "But what exactly is cancer?" People have heard the word all their lives. Very few have had anyone sit down and explain what is actually happening inside the body.
 
@@ -46,8 +59,6 @@ Every time a cell divides, it copies its whole instruction book. Mistakes happen
 When enough of these important genes are damaged, a cell can start to behave differently. It may keep dividing when it should stop. It may ignore the signal to die. Its offspring carry the same faults, and some pick up new ones along the way.
 
 **One change is rarely enough.** Usually a cell needs several faults, collected over years, before it becomes a true cancer cell. That's one reason most cancers are more common as people get older: there has simply been more time for damage to build up.
-
-[DR. SURAGA: Add a line from your practice about how patients usually react when they learn that cancer develops over years rather than overnight.]
 
 ## Tumours: benign and malignant
 
@@ -99,11 +110,11 @@ Go to an emergency department straight away if you vomit blood, pass black tarry
 
 ### Is cancer contagious?
 
-No. You can't catch cancer from someone by touching, sharing food or looking after them. Some infections, such as HPV or hepatitis B, can raise the risk of certain cancers, but the cancer itself doesn't pass from person to person.
+1. You can't catch cancer from someone by touching, sharing food or looking after them. Some infections, such as HPV or hepatitis B, can raise the risk of certain cancers, but the cancer itself doesn't pass from person to person.
 
 ### Is every lump cancer?
 
-No. Most lumps are benign: cysts, fatty lumps, swollen glands from an infection and so on. But you can't tell by feel alone, so a new or growing lump should always be checked by a doctor.
+1. Most lumps are benign: cysts, fatty lumps, swollen glands from an infection and so on. But you can't tell by feel alone, so a new or growing lump should always be checked by a doctor.
 
 ### Does cancer run in families?
 
