@@ -34,7 +34,7 @@ tags:
   - mouth cancer
   - liver cancer
 instagram: ""
-draft: true
+draft: false
 ---
 The end of the year brings weddings, office parties, Christmas and New Year's Eve. For many families, drinks are part of the celebration. And somewhere in the conversation, someone usually says, "A little is fine. Red wine is even good for the heart."
 
