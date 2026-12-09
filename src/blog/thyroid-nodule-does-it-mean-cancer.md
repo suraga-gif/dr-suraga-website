@@ -1,30 +1,40 @@
 ---
+description: >-
+  Found a thyroid nodule on ultrasound? Learn why most are not cancer, which
+  signs matter, and how ultrasound, FNAC and follow-up help decide the next
+  step.
+pillar: D. Cancer types
+primary_keyword: is a thyroid nodule cancer
+awareness_event: Thyroid Awareness Month (January)
 title: "Thyroid nodule found: does it mean cancer?"
 date: 2026-12-31
+summary: >-
+  Thyroid nodules are very common and most are harmless. Here is how doctors
+  work out which ones need attention, from the ultrasound to the FNAC report.
 category: Head and neck
 series: Cancer awareness
-summary: Thyroid nodules are very common and most are harmless. Here is how doctors work out which ones need attention, from the ultrasound to the FNAC report.
-description: "Found a thyroid nodule on ultrasound? Learn why most are not cancer, which signs matter, and how ultrasound, FNAC and follow-up help decide the next step."
 cover: /uploads/images/cover-thyroid-nodule-does-it-mean-cancer.jpg
-coverAlt: "Illustrated cover showing the title, Thyroid nodule found: Does it mean cancer?"
+coverAlt: >-
+  Illustrated cover showing the title, Thyroid nodule found: Does it mean
+  cancer?
+takeaways:
+  - Thyroid nodules are very common, and most are not cancer.
+  - >-
+    An ultrasound and, when needed, a fine needle test (FNAC) show which nodules
+    need treatment.
+  - Many nodules only need a repeat ultrasound after some time.
+  - >-
+    A hoarse voice, a fast-growing or hard lump, or swollen neck glands need
+    prompt attention.
 tags:
   - thyroid nodule
   - thyroid cancer
   - FNAC
   - ultrasound
   - goitre
-takeaways:
-  - Thyroid nodules are very common, and most are not cancer.
-  - An ultrasound and, when needed, a fine needle test (FNAC) show which nodules need treatment.
-  - Many nodules only need a repeat ultrasound after some time.
-  - A hoarse voice, a fast-growing or hard lump, or swollen neck glands need prompt attention.
 instagram: ""
-pillar: D. Cancer types
-primary_keyword: is a thyroid nodule cancer
-awareness_event: Thyroid Awareness Month (January)
-draft: true
+draft: false
 ---
-
 You went for an ultrasound of the neck, or a scan for something else entirely, and the report mentions a "thyroid nodule". Or you noticed a small swelling in the front of your neck while looking in the mirror. Either way, the first question in your mind is usually the same: is this cancer?
 
 So, is a thyroid nodule cancer? In most cases, the answer is no. Thyroid nodules are very common, and the large majority are harmless. This article explains how doctors tell the two apart, what the tests involve, and when a **thyroid nodule** needs more than a watchful eye.
@@ -44,8 +54,6 @@ Nodules become more common with age and are seen more often in women. Many are o
 Most nodules are made of normal thyroid tissue that has grown a little unevenly, or are simple fluid-filled cysts. These don't spread and usually don't need surgery.
 
 A small proportion of nodules do turn out to be thyroid cancer. Even then, the most common types of thyroid cancer usually grow slowly and are among the most treatable cancers, especially when found early.
-
-[DR. SURAGA: Add a line from your practice about how often patients arrive very anxious about a nodule that turns out to be harmless, and what you tell them at the first visit.]
 
 ## Signs that make doctors look more closely
 
