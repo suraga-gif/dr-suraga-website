@@ -1,28 +1,42 @@
 ---
+description: >-
+  HPV vaccine in India explained: how it prevents cervical cancer, the free
+  single-dose drive for 14-year-old girls, safety, the right age, and why
+  screening still matters.
+pillar: A. Prevention and risk reduction
+primary_keyword: HPV vaccine
+awareness_event: Cervical Cancer Awareness Month (January)
 title: "HPV vaccine: protecting your child from cervical cancer"
 date: 2026-12-24
+summary: >-
+  Cervical cancer is one of the few cancers a vaccine can largely prevent. Here
+  is how the HPV vaccine works, who should get it, and what India's free
+  vaccination drive for girls means for your family.
 category: Gynaecological cancers
 series: Cancer awareness
-summary: Cervical cancer is one of the few cancers a vaccine can largely prevent. Here is how the HPV vaccine works, who should get it, and what India's free vaccination drive for girls means for your family.
-description: "HPV vaccine in India explained: how it prevents cervical cancer, the free single-dose drive for 14-year-old girls, safety, the right age, and why screening still matters."
 cover: /uploads/images/cover-hpv-vaccine-cervical-cancer-india.jpg
-coverAlt: "Illustrated cover showing the title, HPV vaccine: Protecting your child from cervical cancer"
+coverAlt: >-
+  Illustrated cover showing the title, HPV vaccine: Protecting your child from
+  cervical cancer
+takeaways:
+  - >-
+    HPV is a common virus that causes almost all cervical cancers. A vaccine
+    prevents infection with the most dangerous types.
+  - >-
+    The vaccine works best when given before any exposure to HPV, which is why
+    it is offered at 9 to 14 years of age.
+  - >-
+    India began a free, single-dose HPV vaccination drive for 14-year-old girls
+    at government health facilities in February 2026.
+  - Vaccinated women still need regular cervical screening later in life.
 tags:
   - HPV vaccine
   - cervical cancer
   - Cervical Cancer Awareness Month
   - vaccination
   - Gardasil
-takeaways:
-  - HPV is a common virus that causes almost all cervical cancers. A vaccine prevents infection with the most dangerous types.
-  - The vaccine works best when given before any exposure to HPV, which is why it is offered at 9 to 14 years of age.
-  - India began a free, single-dose HPV vaccination drive for 14-year-old girls at government health facilities in February 2026.
-  - Vaccinated women still need regular cervical screening later in life.
 instagram: ""
-pillar: A. Prevention and risk reduction
-primary_keyword: HPV vaccine
-awareness_event: Cervical Cancer Awareness Month (January)
-draft: true
+draft: false
 ---
 January is Cervical Cancer Awareness Month. For parents of a young daughter, it's a good moment to ask a question many families are now hearing about: should my child get the HPV vaccine?
 
@@ -58,8 +72,6 @@ In February 2026, the Government of India launched a nationwide HPV vaccination 
 By November 2026, more than one crore doses had been given across the country.
 
 If your daughter is 14, ask at your nearest government health centre or your child's school health contact about the programme. If she is younger or older, talk to your paediatrician or gynaecologist about private vaccination. Availability and recommended schedules can change, so check current details with your doctor.
-
-[DR. SURAGA: Add a line from your practice about the stage at which you most often see cervical cancer in Bengaluru, and why prevention matters.]
 
 ## What about boys, and older girls and women?
 
