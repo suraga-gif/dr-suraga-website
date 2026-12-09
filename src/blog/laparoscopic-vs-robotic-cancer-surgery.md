@@ -1,28 +1,44 @@
 ---
+description: >-
+  Laparoscopic vs robotic cancer surgery explained simply: how each works,
+  possible benefits, limits, cost questions and how your surgeon chooses the
+  right approach.
+pillar: F. Treatment options
+primary_keyword: laparoscopic vs robotic surgery
+awareness_event: none
 title: "Laparoscopic or robotic cancer surgery: what's the difference?"
 date: 2026-12-17
+summary: >-
+  Both are keyhole operations done through small cuts. Here is how laparoscopic
+  and robotic surgery differ, what they have in common, and how surgeons decide
+  which one suits you.
 category: Robotic surgery
 series: Surgery explained
-summary: Both are keyhole operations done through small cuts. Here is how laparoscopic and robotic surgery differ, what they have in common, and how surgeons decide which one suits you.
-description: "Laparoscopic vs robotic cancer surgery explained simply: how each works, possible benefits, limits, cost questions and how your surgeon chooses the right approach."
 cover: /uploads/images/cover-laparoscopic-vs-robotic-cancer-surgery.jpg
-coverAlt: "Illustrated cover showing the title, Laparoscopic or robotic surgery?: What's the difference"
+coverAlt: >-
+  Illustrated cover showing the title, Laparoscopic or robotic surgery?: What's
+  the difference
+takeaways:
+  - >-
+    Laparoscopic and robotic surgery are both keyhole methods that use small
+    cuts instead of one large one.
+  - >-
+    In robotic surgery, the surgeon controls every movement of the instruments
+    from a console. The robot does not operate by itself.
+  - >-
+    Robotic instruments bend like a wrist and give a magnified 3D view, which
+    helps in tight spaces such as the pelvis.
+  - >-
+    Removing the cancer completely comes first. The approach is chosen only if
+    it allows the same thorough operation.
 tags:
   - laparoscopic surgery
   - robotic surgery
   - keyhole surgery
   - minimally invasive surgery
   - cancer surgery
-takeaways:
-  - Laparoscopic and robotic surgery are both keyhole methods that use small cuts instead of one large one.
-  - In robotic surgery, the surgeon controls every movement of the instruments from a console. The robot does not operate by itself.
-  - Robotic instruments bend like a wrist and give a magnified 3D view, which helps in tight spaces such as the pelvis.
-  - Removing the cancer completely comes first. The approach is chosen only if it allows the same thorough operation.
 instagram: ""
-pillar: F. Treatment options
-primary_keyword: laparoscopic vs robotic surgery
-awareness_event: none
-draft: true
+draft: false
 ---
 When patients are told they need an operation for cancer, one of the next questions is often about the method. "Will it be open surgery or keyhole?" "My cousin had robotic surgery. Can I have that too?" "Is robotic better than laparoscopic?"
 
@@ -51,8 +67,6 @@ Its limits: the instruments are straight and don't bend at the tip, the standard
 The surgeon sits at a console in the same operating room and looks into a magnified, high-definition 3D view. Hand controls move the instruments, which bend and rotate like a human wrist, and in some directions even more freely. The system filters out the small natural tremor of the hand.
 
 **The robot does not operate on its own.** This is a common misunderstanding. It cannot make any movement by itself. Every movement is made by the surgeon, in real time. A team, including another surgeon and nurses, stays at the bedside throughout.
-
-[DR. SURAGA: Add a line from your practice about the question patients most often ask when they first hear about robotic surgery.]
 
 ## How do they compare?
 
@@ -109,7 +123,7 @@ In trained hands and properly selected patients, robotic surgery is a well-estab
 
 ### Can every cancer be operated on robotically?
 
-No. Some cancers are better treated with open surgery, and some don't need surgery at all. Your surgeon will explain which approach suits your situation.
+1. Some cancers are better treated with open surgery, and some don't need surgery at all. Your surgeon will explain which approach suits your situation.
 
 ### Does keyhole surgery remove less of the cancer?
 
