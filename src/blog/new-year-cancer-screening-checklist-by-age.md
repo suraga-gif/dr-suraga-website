@@ -1,12 +1,35 @@
 ---
+description: >-
+  Cancer screening checklist by age for adults in India: cervical, breast, oral,
+  bowel, lung, prostate and liver checks, who needs them, and how often to go.
+pillar: B. Screening and early detection
+primary_keyword: cancer screening by age
+awareness_event: none
 title: Your New Year cancer screening checklist, by age
 date: 2026-12-28
+summary: >-
+  Screening finds cancer early, or even before it starts, in people who feel
+  perfectly well. Here is a simple age-by-age checklist to talk over with your
+  doctor this year.
 category: Prevention and screening
 series: Prevention and screening
-summary: Screening finds cancer early, or even before it starts, in people who feel perfectly well. Here is a simple age-by-age checklist to talk over with your doctor this year.
-description: "Cancer screening checklist by age for adults in India: cervical, breast, oral, bowel, lung, prostate and liver checks, who needs them, and how often to go."
 cover: /uploads/images/cover-new-year-cancer-screening-checklist-by-age.jpg
-coverAlt: "Illustrated cover showing the title, Your New Year cancer screening checklist: By age"
+coverAlt: >-
+  Illustrated cover showing the title, Your New Year cancer screening checklist:
+  By age
+takeaways:
+  - >-
+    Screening is for people without symptoms. Anyone with symptoms needs a
+    doctor's visit, not a screening test.
+  - >-
+    Women from 25 to 30 onwards need regular cervical screening, and breast
+    checks become more important from 40.
+  - >-
+    Anyone who uses tobacco or areca nut should have their mouth checked
+    regularly.
+  - >-
+    Bowel, lung, prostate and liver screening depend on age and personal risk,
+    so discuss them with your doctor.
 tags:
   - cancer screening
   - health check-up
@@ -14,16 +37,8 @@ tags:
   - mammogram
   - oral cancer screening
   - colonoscopy
-takeaways:
-  - Screening is for people without symptoms. Anyone with symptoms needs a doctor's visit, not a screening test.
-  - Women from 25 to 30 onwards need regular cervical screening, and breast checks become more important from 40.
-  - Anyone who uses tobacco or areca nut should have their mouth checked regularly.
-  - Bowel, lung, prostate and liver screening depend on age and personal risk, so discuss them with your doctor.
 instagram: ""
-pillar: B. Screening and early detection
-primary_keyword: cancer screening by age
-awareness_event: none
-draft: true
+draft: false
 ---
 Every January, many of us make the same resolutions: eat better, walk more, finally join that gym. Here's one that takes far less effort and could matter much more: book the cancer screening tests that suit your age.
 
@@ -63,8 +78,6 @@ Screening recommendations also change if you have a strong family history of can
 
 **Prostate (men, from about 50).** The PSA blood test can find prostate cancer early, but it also finds slow-growing cancers that would never have caused harm. Most guidelines suggest men aged about 50 to 70 discuss the pros and cons with their doctor before deciding. Men with a family history may start the conversation earlier.
 
-[DR. SURAGA: Add a line from your practice about the most common reason people tell you they skipped screening.]
-
 ## From 50 onwards, for heavy smokers
 
 **Lung screening.** For people aged 50 to 80 who have smoked heavily for many years (and either still smoke or quit within the past 15 years), some international guidelines recommend a yearly **low-dose CT scan** of the chest. In India, the benefit is less clear because old TB scars and other lung findings are common and can lead to many extra tests. Discuss it with a doctor before booking.
@@ -101,7 +114,7 @@ See a doctor within a couple of weeks if you notice:
 
 ### Is a full-body PET-CT scan a good screening test?
 
-No. PET-CT is a powerful test for people who already have cancer, but it isn't recommended for screening healthy people. It involves radiation and often finds harmless things that lead to needless worry and procedures.
+1. PET-CT is a powerful test for people who already have cancer, but it isn't recommended for screening healthy people. It involves radiation and often finds harmless things that lead to needless worry and procedures.
 
 ### I'm 35 and healthy. Do I need any screening?
 
