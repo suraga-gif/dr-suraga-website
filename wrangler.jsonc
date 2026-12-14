@@ -3,8 +3,16 @@
 {
   "name": "dr-suraga-website",
   "compatibility_date": "2025-09-01",
+  "main": "worker/index.js",
   "assets": {
     "directory": "./_site",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
+  },
+  // Daily publish: rebuild the site at 01:35 UTC (7:05 am India time) so posts dated today go live.
+  // A second try at 02:35 UTC (8:05 am) covers a failed first build; Cloudflare skips a duplicate
+  // if the first build is still waiting to start. See worker/index.js.
+  "triggers": {
+    "crons": ["35 1 * * *", "35 2 * * *"]
   }
 }
