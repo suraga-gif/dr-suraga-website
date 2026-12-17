@@ -114,7 +114,7 @@ See a doctor within a couple of weeks if you notice:
 
 ### Is a full-body PET-CT scan a good screening test?
 
-1. PET-CT is a powerful test for people who already have cancer, but it isn't recommended for screening healthy people. It involves radiation and often finds harmless things that lead to needless worry and procedures.
+No. PET-CT is a powerful test for people who already have cancer, but it isn't recommended for screening healthy people. It involves radiation and often finds harmless things that lead to needless worry and procedures.
 
 ### I'm 35 and healthy. Do I need any screening?
 

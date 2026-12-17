@@ -69,7 +69,7 @@ Alcohol also:
 
 ## Does the type of drink matter?
 
-1. Beer, wine, whisky, rum, arrack and toddy all contain the same alcohol, called ethanol. What matters is how much alcohol you drink in total, not the form it comes in.
+No. Beer, wine, whisky, rum, arrack and toddy all contain the same alcohol, called ethanol. What matters is how much alcohol you drink in total, not the form it comes in.
 
 The idea that red wine protects the heart has been widely questioned. Even if there were a small heart benefit, it wouldn't cancel out the cancer risk. No doctor would suggest starting to drink for your health.
 
@@ -121,7 +121,7 @@ Yes. Risk starts to fall after you stop, though it takes years to drop fully. Fo
 
 ### Is beer safer than spirits?
 
-1. A bottle of beer can contain as much alcohol as a peg of whisky or more. The total alcohol is what counts.
+No. A bottle of beer can contain as much alcohol as a peg of whisky or more. The total alcohol is what counts.
 
 ### I'm a woman. Does alcohol affect me differently?
 
@@ -129,7 +129,7 @@ Women generally reach higher blood alcohol levels than men from the same amount,
 
 ### Do hangover tablets or liver tonics protect against cancer?
 
-1. There's no tablet or tonic proven to undo the DNA damage alcohol causes.
+No. There's no tablet or tonic proven to undo the DNA damage alcohol causes.
 
 ## Talk to a specialist
 

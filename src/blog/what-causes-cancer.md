@@ -126,7 +126,7 @@ Not necessarily. Most cancers are not inherited. Your risk may be somewhat highe
 
 ### Can a healthy lifestyle guarantee I won't get cancer?
 
-1. It lowers your risk a lot, but it can't remove it, because some cancers come from chance errors. Screening adds another layer of protection.
+No. It lowers your risk a lot, but it can't remove it, because some cancers come from chance errors. Screening adds another layer of protection.
 
 ## Talk to a specialist
 

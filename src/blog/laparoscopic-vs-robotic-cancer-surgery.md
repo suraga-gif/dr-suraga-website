@@ -123,7 +123,7 @@ In trained hands and properly selected patients, robotic surgery is a well-estab
 
 ### Can every cancer be operated on robotically?
 
-1. Some cancers are better treated with open surgery, and some don't need surgery at all. Your surgeon will explain which approach suits your situation.
+No. Some cancers are better treated with open surgery, and some don't need surgery at all. Your surgeon will explain which approach suits your situation.
 
 ### Does keyhole surgery remove less of the cancer?
 
