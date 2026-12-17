@@ -9,10 +9,16 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
+  // Keep settings added in the Cloudflare dashboard (such as DEPLOY_HOOK_URL) when the site is
+  // deployed. Without this, every deploy deletes dashboard variables that are not listed here.
+  "keep_vars": true,
+  // Keep a log of each timer run (Cloudflare: Workers & Pages > dr-suraga-website > Logs),
+  // so we can see whether the daily rebuild was started and what Cloudflare answered.
+  "observability": { "enabled": true },
   // Daily publish: rebuild the site at 01:35 UTC (7:05 am India time) so posts dated today go live.
-  // A second try at 02:35 UTC (8:05 am) covers a failed first build; Cloudflare skips a duplicate
-  // if the first build is still waiting to start. See worker/index.js.
+  // Extra tries at 8:05 am, 10:05 am and 2:05 pm India time cover a failed build. A rebuild when
+  // nothing is new changes nothing on the website. See worker/index.js.
   "triggers": {
-    "crons": ["35 1 * * *", "35 2 * * *"]
+    "crons": ["35 1 * * *", "35 2 * * *", "35 4 * * *", "35 8 * * *"]
   }
 }

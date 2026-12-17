@@ -13,6 +13,7 @@ export default {
   },
 
   async scheduled(event, env, ctx) {
+    console.log(`Daily publish timer ran (${event.cron}).`);
     if (!env.DEPLOY_HOOK_URL) {
       console.error("Daily publish skipped: the DEPLOY_HOOK_URL secret is not set.");
       return;
