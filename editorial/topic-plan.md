@@ -1,15 +1,15 @@
 # Rolling plan
 
-Updated: 2026-12-13. Publishing rhythm: **two articles a week, every Monday and Thursday**. Every article is saved hidden ("Hide from website") and goes live only after Dr. Suraga switches it on. A live list of what is waiting is at the top of /share/.
+Updated: 2026-12-20. Publishing rhythm: **two articles a week, every Monday and Thursday**. Every article is saved hidden ("Hide from website") and goes live only after Dr. Suraga switches it on. A live list of what is waiting is at the top of /share/.
 
 Articles are grouped into **series** (field `series`) as well as the body-part `category`, so readers can browse by theme: Understanding cancer (numbered, `seriesPart`), Cancer awareness, Know your cancer, Prevention and screening, Surgery explained, Myth busters, Advances in cancer care. The weekly drafts use only the front matter fields listed in `INSTRUCTIONS.md`, so a series is suggested in the weekly note for Dr. Suraga to pick in the editor.
 
-## Drafted (14 Dec 2026 to 22 Feb 2027)
+## Drafted (21 Dec 2026 to 8 Mar 2027)
 
-| Date | Article | Series | Status (13 Dec) |
+Already live: 7, 10, 14 and 17 December. Approved and scheduled: 21, 24, 28 and 31 December.
+
+| Date | Article | Series | Status (20 Dec) |
 |---|---|---|---|
-| Mon 14 Dec | What causes cancer? Genes, habits, infections and chance | Understanding cancer 2 | approved |
-| Thu 17 Dec | Laparoscopic or robotic cancer surgery: what's the difference? | Surgery explained | approved |
 | Mon 21 Dec | Alcohol and cancer: is any amount safe? | Prevention and screening | approved |
 | Thu 24 Dec | HPV vaccine: protecting your child from cervical cancer | Cancer awareness (Cervical, Jan) | approved |
 | Mon 28 Dec | Your New Year cancer screening checklist, by age | Prevention and screening | approved |
@@ -25,24 +25,28 @@ Articles are grouped into **series** (field `series`) as well as the body-part `
 | Mon 1 Feb | Immunotherapy explained | Advances in cancer care | waiting |
 | Thu 4 Feb | Gallstones and gallbladder cancer: what's the link? | Know your cancer | waiting |
 | Mon 8 Feb | Cancer in the family: when should you consider genetic testing? | Advances in cancer care | waiting |
-| Thu 11 Feb | Childhood cancer: warning signs parents shouldn't ignore (new, 13 Dec) | Cancer awareness (15 Feb) | waiting |
-| Mon 15 Feb | Palliative care: what it is, and what it isn't (new, 13 Dec) | suggest: Know your cancer or none | waiting |
-| Thu 18 Feb | Found a breast lump? What it could be, and how doctors find out (new, 13 Dec) | Know your cancer | waiting |
-| Mon 22 Feb | CT, MRI or PET-CT: which cancer scan, and why? (new, 13 Dec) | suggest: Understanding cancer (no part number) or none | waiting |
+| Thu 11 Feb | Childhood cancer: warning signs parents shouldn't ignore | Cancer awareness (15 Feb) | waiting |
+| Mon 15 Feb | Palliative care: what it is, and what it isn't | suggest: none | waiting |
+| Thu 18 Feb | Found a breast lump? What it could be, and how doctors find out | Know your cancer | waiting |
+| Mon 22 Feb | CT, MRI or PET-CT: which cancer scan, and why? | suggest: none | waiting |
+| Thu 25 Feb | Colonoscopy: what really happens, from preparation to results (new, 20 Dec) | suggest: Cancer awareness (Colorectal, March) | waiting |
+| Mon 1 Mar | Bleeding after menopause: when to think of womb cancer (new, 20 Dec) | suggest: Know your cancer | waiting |
+| Thu 4 Mar | Losing weight without trying: when should you worry? (new, 20 Dec) | suggest: none | waiting |
+| Mon 8 Mar | Cancer fatigue: why you feel so tired, and what actually helps (new, 20 Dec) | suggest: none | waiting |
 
-## Next batches (from Thu 25 Feb 2027)
+## Next batches (from Thu 11 Mar 2027)
 
-Pillars still thin after this batch: **I (survivorship)**, **H (living with cancer)**, **A (tobacco and areca nut)**. Breast now has a first article; colorectal returns for March.
+Kidney cancer, multiple myeloma and PSA testing were dropped from the plan because they fall outside the site's 10 topic categories and Dr. Suraga's listed specialties. They can come back if he wants them. Pillars still thin: **I (survivorship)**, **J (palliative and supportive care)**, **A (tobacco and areca nut)**. Colorectal (and the stoma article) waits until at least 31 Jan so it is 6 weeks after this week's colonoscopy draft.
 
-| Week of | Likely topics | Pillar | Why |
-|---|---|---|---|
-| 20 Dec run (for 25 Feb, 1 Mar, 4 Mar) | Colonoscopy: what really happens (B); young-onset bowel cancer warning signs (C/D); life after a stoma (I) | B, D, I | Colorectal Cancer Awareness Month (March) |
-| 27 Dec run (for 8, 11, 15 Mar) | Kidney cancer found by chance on a scan (D); multiple myeloma basics, if it fits the practice (D); managing tiredness during treatment (H) | D, H | Kidney Cancer and Myeloma Awareness Month (March) |
-| 3 Jan run (for 18, 22, 25 Mar) | PSA test: should you get one? (B); tongue cancer (D); returning to work after cancer (I) | B, D, I | Balance pillars |
-| 10 Jan run (for 29 Mar, 1, 5 Apr) | Areca nut and oral submucous fibrosis (A); oesophageal cancer and swallowing difficulty (C/D); pain control at home (J) | A, C, J | Oral, Head and Neck and Oesophageal Cancer Awareness Month (April) |
-| 17 Jan run | Testicular self-check (B/C); hepatitis B and liver cancer (A) ahead of World Liver Day (19 Apr) | A, B | April events |
-| 24 Jan run | Painless jaundice and pancreatic cancer (C); reading a pathology report (E); fertility before cancer treatment (H) | C, E, H | Fill gaps |
-| 31 Jan run | Lung cancer in people who never smoked (D); clinical trials explained (F); fear of recurrence (I) | D, F, I | Fill gaps |
-| 7 Feb run | Skin and melanoma checks ahead of May (B); ovarian cancer and BRCA (G) ahead of World Ovarian Cancer Day (8 May) | B, G | May events |
+| Run | For publish dates | Likely topics | Pillars | Why |
+|---|---|---|---|---|
+| 27 Dec | 11, 15, 18 Mar | Painless jaundice and pancreatic cancer (C); reading a pathology report (E); returning to work after cancer (I) | C, E, I | Fill gaps |
+| 3 Jan | 22, 25, 29 Mar | Soft tissue sarcoma: a lump that keeps growing (D); hepatitis B vaccine and liver cancer (A); pain control at home (J) | D, A, J | Fill gaps; liver angle ahead of World Liver Day (19 Apr) |
+| 10 Jan | 1, 5, 8, 12 Apr | Areca nut and oral submucous fibrosis (A, awareness); trouble swallowing and oesophageal cancer (D); clinical trials explained (F); fertility before cancer treatment (H) | A, D, F, H | Oral, Head and Neck and Oesophageal Cancer Awareness Month (April) |
+| 17 Jan | 15, 19, 22 Apr | Testicular self-check (B); tongue cancer: surgery and speech (D, 6+ months after mouth ulcer article); targeted therapy explained (F) | B, D, F | April events |
+| 24 Jan | 26, 29 Apr, 3 May | Skin and mole checks ahead of May (B); advance care planning (J); emotional health during treatment (H) | B, J, H | Skin Cancer Awareness Month (May) |
+| 31 Jan | 6, 10, 13 May | Life after a stoma (I); H. pylori and stomach cancer prevention (A); tumour boards: how decisions are made (E) | I, A, E | Fill gaps |
+| 7 Feb | 17, 20, 24 May | Ovarian cancer and BRCA (G, after World Ovarian Cancer Day 8 May, or move earlier); lung cancer in people who never smoked (D); fear of recurrence (I) | G, D, I | May events |
+| 14 Feb | 27, 31 May, 3 Jun | Quitting tobacco: what actually works (A, World No Tobacco Day 31 May); bladder cancer and blood in urine (C), if it fits the practice; survivorship in young adults (I) | A, C, I | May/June events |
 
-Note: the queue now runs to 22 February. If Dr. Suraga prefers a shorter queue, later batches can be smaller or move to one article a week.
+Note: the queue now runs to 8 March. If Dr. Suraga prefers a shorter queue, later batches can be smaller or move to one article a week.
