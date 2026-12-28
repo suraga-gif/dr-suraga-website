@@ -1,28 +1,44 @@
 ---
+description: >-
+  Ovarian cancer symptoms are easy to miss: bloating, early fullness, pelvic
+  pain and urinary changes. Learn the warning signs, risk factors and tests in
+  plain language.
+pillar: C. Symptoms and when to see a doctor
+primary_keyword: ovarian cancer symptoms
+awareness_event: none
 title: "Ovarian cancer: the quiet symptoms women brush aside"
 date: 2027-01-14
+summary: >-
+  Ovarian cancer often causes vague symptoms like bloating and feeling full
+  quickly, which are easy to blame on gas or age. Here is what to watch for and
+  when to get checked.
 category: Gynaecological cancers
 series: Know your cancer
-summary: Ovarian cancer often causes vague symptoms like bloating and feeling full quickly, which are easy to blame on gas or age. Here is what to watch for and when to get checked.
-description: "Ovarian cancer symptoms are easy to miss: bloating, early fullness, pelvic pain and urinary changes. Learn the warning signs, risk factors and tests in plain language."
 cover: /uploads/images/cover-ovarian-cancer-symptoms-women-ignore.jpg
-coverAlt: "Illustrated cover showing the title, Ovarian cancer: The quiet symptoms women brush aside"
+coverAlt: >-
+  Illustrated cover showing the title, Ovarian cancer: The quiet symptoms women
+  brush aside
+takeaways:
+  - >-
+    Ovarian cancer often causes vague symptoms such as bloating, early fullness,
+    pelvic pain or needing to pass urine often.
+  - >-
+    The warning sign is a new symptom that happens most days and lasts more than
+    two or three weeks.
+  - >-
+    An ultrasound and a CA-125 blood test are usually the first tests, but only
+    surgery or a biopsy confirms cancer.
+  - >-
+    Women with a strong family history of ovarian or breast cancer should ask
+    about genetic counselling.
 tags:
   - ovarian cancer
   - ovarian cancer symptoms
   - bloating
   - CA-125
   - gynaecological cancer
-takeaways:
-  - Ovarian cancer often causes vague symptoms such as bloating, early fullness, pelvic pain or needing to pass urine often.
-  - The warning sign is a new symptom that happens most days and lasts more than two or three weeks.
-  - An ultrasound and a CA-125 blood test are usually the first tests, but only surgery or a biopsy confirms cancer.
-  - Women with a strong family history of ovarian or breast cancer should ask about genetic counselling.
 instagram: ""
-pillar: C. Symptoms and when to see a doctor
-primary_keyword: ovarian cancer symptoms
-awareness_event: none
-draft: true
+draft: false
 ---
 Many women put their own health last. A swollen tummy is blamed on gas, a few extra kilos or "getting older". Feeling full after a few bites is put down to acidity. Needing to pass urine more often is put down to age. Weeks pass, sometimes months.
 
@@ -54,8 +70,6 @@ Other symptoms can include:
 - Bleeding after menopause or irregular bleeding (more common with other gynaecological cancers, but always worth checking)
 
 **What makes them worrying is the pattern.** Ordinary bloating comes and goes with meals. The symptoms of ovarian cancer tend to be **new**, happen **most days**, and **persist for more than two to three weeks**.
-
-[DR. SURAGA: Add a line from your practice about how long women you see have usually had symptoms before coming in, and what they had put it down to.]
 
 ## A common misunderstanding: "My Pap smear was normal, so I'm fine"
 
@@ -113,7 +127,7 @@ Also see a doctor for any bleeding after menopause.
 
 ### Is every ovarian cyst cancer?
 
-No. Most ovarian cysts are harmless, especially in women who still have periods. Many go away on their own. Your doctor will decide based on the cyst's appearance on ultrasound, your age and sometimes CA-125, whether it needs watching or removal.
+1. Most ovarian cysts are harmless, especially in women who still have periods. Many go away on their own. Your doctor will decide based on the cyst's appearance on ultrasound, your age and sometimes CA-125, whether it needs watching or removal.
 
 ### Can ovarian cancer be prevented?
 
