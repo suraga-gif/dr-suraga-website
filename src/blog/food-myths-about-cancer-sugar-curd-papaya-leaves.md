@@ -1,28 +1,41 @@
 ---
+description: >-
+  Does sugar feed cancer? Should you avoid curd or non-veg during treatment? A
+  doctor explains common Indian food myths about cancer and what to eat instead.
+pillar: H. Living with cancer
+primary_keyword: does sugar feed cancer
+awareness_event: none
 title: "Sugar, curd and papaya leaves: food myths about cancer"
 date: 2027-01-25
+summary: >-
+  Families hear a lot of food advice after a cancer diagnosis, from cutting out
+  sugar to drinking papaya leaf juice. Here is what the evidence says about the
+  most common food myths.
 category: Patient guides
 series: Myth busters
-summary: Families hear a lot of food advice after a cancer diagnosis, from cutting out sugar to drinking papaya leaf juice. Here is what the evidence says about the most common food myths.
-description: "Does sugar feed cancer? Should you avoid curd or non-veg during treatment? A doctor explains common Indian food myths about cancer and what to eat instead."
 cover: /uploads/images/cover-food-myths-about-cancer-sugar-curd-papaya-leaves.jpg
-coverAlt: "Illustrated cover showing the title, Sugar, curd and papaya leaves: Food myths about cancer"
+coverAlt: >-
+  Illustrated cover showing the title, Sugar, curd and papaya leaves: Food myths
+  about cancer
+takeaways:
+  - >-
+    Sugar doesn't specifically feed cancer. All cells use sugar, and cutting it
+    out completely doesn't starve a tumour.
+  - >-
+    Protein from eggs, fish, chicken, dal, paneer and curd helps the body
+    recover during treatment.
+  - No food, juice or herbal product has been shown to cure cancer.
+  - >-
+    Some supplements and herbs can interfere with chemotherapy, so always tell
+    your doctor what you are taking.
 tags:
   - cancer diet myths
   - sugar and cancer
   - nutrition during cancer treatment
   - papaya leaf
   - alkaline diet
-takeaways:
-  - Sugar doesn't specifically feed cancer. All cells use sugar, and cutting it out completely doesn't starve a tumour.
-  - Protein from eggs, fish, chicken, dal, paneer and curd helps the body recover during treatment.
-  - No food, juice or herbal product has been shown to cure cancer.
-  - Some supplements and herbs can interfere with chemotherapy, so always tell your doctor what you are taking.
 instagram: ""
-pillar: H. Living with cancer
-primary_keyword: does sugar feed cancer
-awareness_event: none
-draft: true
+draft: false
 ---
 When someone in the family is diagnosed with cancer, food advice arrives from every direction. Relatives, neighbours, WhatsApp forwards and YouTube videos all have a view. "Stop sugar, it feeds the cancer." "No curd, it's too cold." "No non-veg during chemo." "Drink papaya leaf juice every morning."
 
@@ -51,8 +64,6 @@ During treatment, the body needs extra **protein** to repair tissues, heal after
 There's no medical reason to stop well-cooked non-vegetarian food during treatment. Vegetarians can get good protein from dal, pulses, paneer, curd, milk, soya and nuts. What matters is getting enough protein from whatever foods fit your habits and beliefs.
 
 Red and processed meats (like sausages and salami) eaten in large amounts over many years are linked to bowel cancer. That's a reason to keep them limited in the long run. It's not a reason to avoid an egg or a piece of fish during chemotherapy.
-
-[DR. SURAGA: Add a line from your practice about the food restrictions families most often impose on patients during treatment.]
 
 ## Myth 4: "Papaya leaf juice, wheatgrass or turmeric can cure cancer"
 
