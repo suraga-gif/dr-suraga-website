@@ -1,28 +1,42 @@
 ---
+description: >-
+  Why does cancer come back after surgery or chemotherapy? Learn about hidden
+  cancer cells, dormancy and resistance, how doctors lower recurrence risk, and
+  follow-up.
+pillar: I. Survivorship
+primary_keyword: why does cancer come back
+awareness_event: none
 title: Why can cancer come back after treatment?
 date: 2027-01-18
+summary: >-
+  Even after successful surgery or treatment, cancer sometimes returns. Here is
+  why that happens, what doctors do to lower the risk, and why follow-up visits
+  matter.
 category: Patient guides
 series: Understanding cancer
 seriesPart: 5
-summary: Even after successful surgery or treatment, cancer sometimes returns. Here is why that happens, what doctors do to lower the risk, and why follow-up visits matter.
-description: "Why does cancer come back after surgery or chemotherapy? Learn about hidden cancer cells, dormancy and resistance, how doctors lower recurrence risk, and follow-up."
 cover: /uploads/images/cover-why-can-cancer-come-back-after-treatment.jpg
-coverAlt: "Illustrated cover showing the title, Why can cancer come back?: After treatment"
+coverAlt: >-
+  Illustrated cover showing the title, Why can cancer come back?: After
+  treatment
+takeaways:
+  - >-
+    Cancer can come back because a few cells, too small to see on any scan, may
+    survive treatment.
+  - These cells can stay quiet for months or years before growing again.
+  - >-
+    Treatment after surgery, such as chemotherapy or radiation, aims to kill
+    those hidden cells and lower the risk.
+  - >-
+    Regular follow-up helps catch a recurrence early, when more treatment
+    options are available.
 tags:
   - cancer recurrence
   - cancer coming back
   - follow-up after cancer
   - adjuvant therapy
   - survivorship
-takeaways:
-  - Cancer can come back because a few cells, too small to see on any scan, may survive treatment.
-  - These cells can stay quiet for months or years before growing again.
-  - Treatment after surgery, such as chemotherapy or radiation, aims to kill those hidden cells and lower the risk.
-  - Regular follow-up helps catch a recurrence early, when more treatment options are available.
 instagram: ""
-pillar: I. Survivorship
-primary_keyword: why does cancer come back
-awareness_event: none
 draft: true
 ---
 After cancer surgery, patients often ask some version of the same question: "Doctor, you removed it all. So why do I need more treatment? And why do I have to keep coming back for check-ups?" Others, a few years later, ask something harder: "It was gone. Why has it come back?"
@@ -56,8 +70,6 @@ Surgery removes the tumour you can see, with a margin of healthy tissue and ofte
 Some of these stray cancer cells don't grow straight away. They can stay in a resting state, called **dormancy**, for months or even many years. During this time they cause no symptoms and don't show on scans.
 
 Scientists are still learning what wakes them up. Changes in the surrounding tissue, the immune system or blood supply may all play a part. This is one reason some cancers, such as certain breast cancers, can recur ten or more years after treatment.
-
-[DR. SURAGA: Add a line from your practice about how you explain dormant cells to patients who feel well and wonder why follow-up continues.]
 
 ## Reason 3: cells that resist treatment
 
