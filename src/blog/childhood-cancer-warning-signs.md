@@ -1,30 +1,44 @@
 ---
+description: >-
+  Childhood cancer symptoms explained for parents: which fevers, lumps, bruises,
+  eye changes and pains need a doctor's check, and when to go to emergency.
+pillar: C. Symptoms and when to see a doctor
+primary_keyword: childhood cancer symptoms
+awareness_event: International Childhood Cancer Day (15 February)
 title: "Childhood cancer: warning signs parents shouldn't ignore"
 date: 2027-02-11
+summary: >-
+  Cancer in children is rare, and most fevers, lumps and tired days have
+  ordinary causes. But some signs need a doctor's check soon. Here is what to
+  watch for, and what to do.
 category: Patient guides
-summary: Cancer in children is rare, and most fevers, lumps and tired days have ordinary causes. But some signs need a doctor's check soon. Here is what to watch for, and what to do.
-description: "Childhood cancer symptoms explained for parents: which fevers, lumps, bruises, eye changes and pains need a doctor's check, and when to go to emergency."
 cover: ""
 coverAlt: ""
+takeaways:
+  - >-
+    Cancer in children is rare. Most fevers, lumps and aches in children have
+    common, harmless causes.
+  - >-
+    The signs to take seriously are the ones that don't go away, keep coming
+    back or keep getting worse.
+  - >-
+    A white glow in the pupil of a child's eye in photos should be checked by a
+    doctor promptly.
+  - >-
+    Childhood cancers usually aren't caused by anything the parents did, and
+    most can't be prevented.
+  - >-
+    Early diagnosis and treatment at a centre with a children's cancer team give
+    a child a better chance.
 tags:
   - childhood cancer
   - children
   - symptoms
   - early diagnosis
   - International Childhood Cancer Day
-takeaways:
-  - Cancer in children is rare. Most fevers, lumps and aches in children have common, harmless causes.
-  - The signs to take seriously are the ones that don't go away, keep coming back or keep getting worse.
-  - A white glow in the pupil of a child's eye in photos should be checked by a doctor promptly.
-  - Childhood cancers usually aren't caused by anything the parents did, and most can't be prevented.
-  - Early diagnosis and treatment at a centre with a children's cancer team give a child a better chance.
 instagram: ""
-pillar: C. Symptoms and when to see a doctor
-primary_keyword: childhood cancer symptoms
-awareness_event: International Childhood Cancer Day (15 February)
-draft: true
+draft: false
 ---
-
 Every parent has lain awake worrying about a child's fever or a lump that wasn't there last week. Most of the time, the cause turns out to be an infection, a minor injury or a growing body doing what growing bodies do. That's true, and it's reassuring.
 
 But cancer does happen in children, and the early signs often look like everyday illnesses. This article explains the **childhood cancer symptoms** that deserve a doctor's attention, so you can tell the difference between "let's watch it" and "let's get it checked". International Childhood Cancer Day falls on 15 February, and early recognition is one of the most useful things a family can learn.
@@ -65,8 +79,6 @@ Other eye signs to get checked are a new squint (eyes not looking in the same di
 **"Let's try one more round of home remedies first."** Many families try tonics, diets or traditional remedies for weeks before seeing a doctor. These can delay a diagnosis without helping. A blood test is simple and can answer many questions quickly.
 
 **"Did we cause this?"** Parents often blame themselves, or relatives blame the mother. Most childhood cancers are not caused by anything the parents did or didn't do, or by diet or lifestyle. Unlike many adult cancers, most cannot be prevented, and there are no routine screening tests for them. What makes the biggest difference is a prompt diagnosis.
-
-[DR. SURAGA: Add a line from your practice about how families commonly delay seeing a doctor for a child's symptoms, or about the guilt parents carry, if this matches what you see.]
 
 ## What will the doctor do?
 
