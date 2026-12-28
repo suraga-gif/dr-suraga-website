@@ -1,28 +1,42 @@
 ---
+description: >-
+  World Cancer Day 2027 and the United by Unique theme: why every cancer and
+  every patient is different, what personalised care means, and questions to ask
+  your doctor.
+pillar: K. Special topics
+primary_keyword: World Cancer Day
+awareness_event: World Cancer Day (4 February)
 title: "World Cancer Day: why no two cancers, or two patients, are the same"
 date: 2027-01-28
+summary: >-
+  World Cancer Day falls on 4 February, and this year's theme is people-centred
+  care. Here is why your cancer and your treatment plan are personal, and how
+  you and your family can take part in decisions.
 category: Patient guides
 series: Cancer awareness
-summary: World Cancer Day falls on 4 February, and this year's theme is people-centred care. Here is why your cancer and your treatment plan are personal, and how you and your family can take part in decisions.
-description: "World Cancer Day 2027 and the United by Unique theme: why every cancer and every patient is different, what personalised care means, and questions to ask your doctor."
 cover: /uploads/images/cover-world-cancer-day-no-two-cancers-are-the-same.jpg
-coverAlt: "Illustrated cover showing the title, World Cancer Day: No two cancers, or two patients, are the same"
+coverAlt: >-
+  Illustrated cover showing the title, World Cancer Day: No two cancers, or two
+  patients, are the same
+takeaways:
+  - >-
+    World Cancer Day is on 4 February. The 2025 to 2027 theme, "United by
+    Unique", is about care built around each person.
+  - >-
+    Two people with the same cancer can need very different treatment, depending
+    on the cancer's type, stage and biology.
+  - Your age, health, work, family and wishes also shape the right plan.
+  - >-
+    You can take part in decisions by asking questions, bringing family, and
+    seeking a second opinion if unsure.
 tags:
   - World Cancer Day
   - United by Unique
   - personalised cancer care
   - shared decision making
   - second opinion
-takeaways:
-  - World Cancer Day is on 4 February. The 2025 to 2027 theme, "United by Unique", is about care built around each person.
-  - Two people with the same cancer can need very different treatment, depending on the cancer's type, stage and biology.
-  - Your age, health, work, family and wishes also shape the right plan.
-  - You can take part in decisions by asking questions, bringing family, and seeking a second opinion if unsure.
 instagram: ""
-pillar: K. Special topics
-primary_keyword: World Cancer Day
-awareness_event: World Cancer Day (4 February)
-draft: true
+draft: false
 ---
 On 4 February every year, organisations around the world mark **World Cancer Day**, led by the Union for International Cancer Control (UICC). Since 2025, the campaign has run under the theme **"United by Unique"**, and 2027 is its final year. The focus is people-centred care: the idea that cancer care should be planned around the person, not just the disease.
 
@@ -55,8 +69,6 @@ The same cancer in two different people may still call for different plans, beca
 - **Values and wishes.** Some people want every possible treatment. Others put more weight on quality of life, staying at home or avoiding particular side effects.
 
 People-centred care means these things are discussed openly, not assumed.
-
-[DR. SURAGA: Add a line from your practice about how a patient's personal circumstances have changed a treatment discussion (without identifying details).]
 
 ## How cancer teams personalise treatment
 
@@ -106,7 +118,7 @@ The 2025 to 2027 campaign theme is "United by Unique". Its third year focuses on
 
 ### Is it rude to ask my doctor for a second opinion?
 
-No. Second opinions are common in cancer care, and most specialists are happy to share your reports. A second opinion can confirm the plan or offer another option.
+1. Second opinions are common in cancer care, and most specialists are happy to share your reports. A second opinion can confirm the plan or offer another option.
 
 ### Why does my treatment differ from what I read online?
 
