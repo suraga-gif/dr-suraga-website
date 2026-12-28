@@ -1,13 +1,37 @@
 ---
-title: "How cancer spreads and hides from the body's defences"
+description: >-
+  How does cancer spread? A simple guide to metastasis, lymph nodes, new blood
+  vessels and how cancer hides from the immune system, and what it means for
+  staging.
+pillar: E. Diagnosis and staging
+primary_keyword: how does cancer spread
+awareness_event: none
+title: How cancer spreads and hides from the body's defences
 date: 2027-01-11
+summary: >-
+  A cancer becomes dangerous when it builds its own blood supply, invades nearby
+  tissue, travels to other organs and hides from the immune system. Here is how
+  each step works, in plain words.
 category: Patient guides
 series: Understanding cancer
 seriesPart: 4
-summary: A cancer becomes dangerous when it builds its own blood supply, invades nearby tissue, travels to other organs and hides from the immune system. Here is how each step works, in plain words.
-description: "How does cancer spread? A simple guide to metastasis, lymph nodes, new blood vessels and how cancer hides from the immune system, and what it means for staging."
 cover: /uploads/images/cover-how-cancer-spreads-and-hides.jpg
-coverAlt: "Illustrated cover showing the title, How cancer spreads: And hides from the body's defences"
+coverAlt: >-
+  Illustrated cover showing the title, How cancer spreads: And hides from the
+  body's defences
+takeaways:
+  - >-
+    To grow beyond a tiny size, a tumour needs its own blood supply, so it
+    signals the body to grow new vessels.
+  - >-
+    Cancer spreads by invading nearby tissue and travelling through lymph
+    vessels or the bloodstream to other organs.
+  - >-
+    Cancer cells find ways to hide from or switch off the immune system, which
+    normally removes abnormal cells.
+  - >-
+    How far a cancer has spread decides its stage, and the stage guides
+    treatment.
 tags:
   - how cancer spreads
   - metastasis
@@ -15,16 +39,8 @@ tags:
   - immune system
   - hallmarks of cancer
   - staging
-takeaways:
-  - To grow beyond a tiny size, a tumour needs its own blood supply, so it signals the body to grow new vessels.
-  - Cancer spreads by invading nearby tissue and travelling through lymph vessels or the bloodstream to other organs.
-  - Cancer cells find ways to hide from or switch off the immune system, which normally removes abnormal cells.
-  - How far a cancer has spread decides its stage, and the stage guides treatment.
 instagram: ""
-pillar: E. Diagnosis and staging
-primary_keyword: how does cancer spread
-awareness_event: none
-draft: true
+draft: false
 ---
 When people hear that a cancer has "spread", it's usually the moment a diagnosis feels most frightening. Words like "metastasis", "nodes positive" and "stage 4" appear in reports, often with little explanation.
 
@@ -80,8 +96,6 @@ The tissue around a tumour, including blood vessels, immune cells and support ce
 - **M (metastasis):** whether it has spread to distant organs
 
 These combine into an overall stage, usually from 1 to 4. A higher stage means more spread. Stage guides the treatment plan, which may include surgery, chemotherapy, radiation or a combination, and in what order.
-
-[DR. SURAGA: Add a line from your practice about the stage at which patients most often first come to you, and what difference earlier presentation makes.]
 
 ## A common misunderstanding: "Stage 4 means nothing can be done"
 
