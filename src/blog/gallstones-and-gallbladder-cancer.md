@@ -38,7 +38,7 @@ tags:
   - cholecystectomy
   - gallbladder polyp
 instagram: ""
-draft: true
+draft: false
 ---
 Gallstones are very common. Many people find out about them by chance on an ultrasound done for something else. Others learn the hard way, with a sudden attack of pain after a heavy meal. Once stones are found, a common question follows: "Should I get my gallbladder removed, or can I just leave it?"
 
