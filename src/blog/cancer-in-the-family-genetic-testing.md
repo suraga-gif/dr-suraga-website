@@ -1,12 +1,36 @@
 ---
+description: >-
+  Hereditary cancer and genetic testing explained: BRCA, Lynch syndrome, family
+  history warning signs, genetic counselling, what results mean and how they
+  help your family.
+pillar: G. Precision oncology and genetics
+primary_keyword: genetic testing for cancer
+awareness_event: none
 title: "Cancer in the family: when should you consider genetic testing?"
 date: 2027-02-08
+summary: >-
+  A small share of cancers run in families because of an inherited gene change.
+  Here is how to tell when your family history is worth a closer look, what
+  genetic testing involves, and what the results mean.
 category: Prevention and screening
 series: Advances in cancer care
-summary: A small share of cancers run in families because of an inherited gene change. Here is how to tell when your family history is worth a closer look, what genetic testing involves, and what the results mean.
-description: "Hereditary cancer and genetic testing explained: BRCA, Lynch syndrome, family history warning signs, genetic counselling, what results mean and how they help your family."
 cover: /uploads/images/cover-cancer-in-the-family-genetic-testing.jpg
-coverAlt: "Illustrated cover showing the title, Cancer in the family: When should you consider genetic testing?"
+coverAlt: >-
+  Illustrated cover showing the title, Cancer in the family: When should you
+  consider genetic testing?
+takeaways:
+  - >-
+    About 5 to 10 percent of cancers are caused by an inherited gene change
+    passed down in families.
+  - >-
+    Warning signs include several relatives with related cancers, cancer before
+    50, or one person with more than one cancer.
+  - >-
+    Genetic counselling before and after testing helps you understand what the
+    results mean.
+  - >-
+    A positive result allows earlier screening and preventive steps for you and
+    your relatives.
 tags:
   - genetic testing for cancer
   - hereditary cancer
@@ -14,16 +38,8 @@ tags:
   - Lynch syndrome
   - family history
   - genetic counselling
-takeaways:
-  - About 5 to 10 percent of cancers are caused by an inherited gene change passed down in families.
-  - Warning signs include several relatives with related cancers, cancer before 50, or one person with more than one cancer.
-  - Genetic counselling before and after testing helps you understand what the results mean.
-  - A positive result allows earlier screening and preventive steps for you and your relatives.
 instagram: ""
-pillar: G. Precision oncology and genetics
-primary_keyword: genetic testing for cancer
-awareness_event: none
-draft: true
+draft: false
 ---
 "My mother had breast cancer, and so did her sister. Am I next?" "My father and grandfather both had bowel cancer in their forties. Should I be worried?"
 
@@ -58,8 +74,6 @@ Consider talking to a doctor about genetic counselling if, on the same side of t
 - **A known gene change** already found in a relative
 
 People who have already been diagnosed with certain cancers, such as ovarian, pancreatic, male breast, triple-negative breast cancer at a young age, or bowel cancer with specific tumour features, may be offered genetic testing as part of their care.
-
-[DR. SURAGA: Add a line from your practice about how often patients come in unaware of a strong family pattern until you draw out their family tree.]
 
 ## What genetic counselling involves
 
@@ -101,7 +115,7 @@ Talk to your doctor about genetic counselling if your family has any of the warn
 
 ### Should everyone get a genetic test for cancer?
 
-No. Testing is most useful for people with a suggestive personal or family history. Testing people at low risk can produce confusing results without much benefit.
+1. Testing is most useful for people with a suggestive personal or family history. Testing people at low risk can produce confusing results without much benefit.
 
 ### Can children be tested?
 
