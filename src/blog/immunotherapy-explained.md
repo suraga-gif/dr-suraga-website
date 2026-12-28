@@ -1,28 +1,42 @@
 ---
+description: >-
+  What is cancer immunotherapy? A simple guide to checkpoint inhibitors, CAR-T
+  and vaccines, which cancers it helps, side effects, cost questions and what it
+  can't do.
+pillar: F. Treatment options
+primary_keyword: what is immunotherapy
+awareness_event: World Cancer Day (4 February)
 title: "Immunotherapy explained: helping your immune system fight cancer"
 date: 2027-02-01
+summary: >-
+  Immunotherapy has changed treatment for several cancers by helping the immune
+  system recognise and attack cancer cells. Here is how it works, who it helps,
+  its side effects and its limits.
 category: Patient guides
 series: Advances in cancer care
-summary: Immunotherapy has changed treatment for several cancers by helping the immune system recognise and attack cancer cells. Here is how it works, who it helps, its side effects and its limits.
-description: "What is cancer immunotherapy? A simple guide to checkpoint inhibitors, CAR-T and vaccines, which cancers it helps, side effects, cost questions and what it can't do."
 cover: /uploads/images/cover-immunotherapy-explained.jpg
-coverAlt: "Illustrated cover showing the title, Immunotherapy explained: Helping your immune system fight cancer"
+coverAlt: >-
+  Illustrated cover showing the title, Immunotherapy explained: Helping your
+  immune system fight cancer
+takeaways:
+  - Immunotherapy helps your own immune system find and attack cancer cells.
+  - >-
+    The most common type, checkpoint inhibitors, releases the brakes that cancer
+    uses to switch off immune cells.
+  - >-
+    It works very well for some people with certain cancers, but not for
+    everyone, and tests on the tumour can help predict who benefits.
+  - >-
+    Side effects are different from chemotherapy and can affect any organ, so
+    report new symptoms early.
 tags:
   - immunotherapy
   - checkpoint inhibitors
   - CAR-T
   - cancer treatment advances
   - PD-L1
-takeaways:
-  - Immunotherapy helps your own immune system find and attack cancer cells.
-  - The most common type, checkpoint inhibitors, releases the brakes that cancer uses to switch off immune cells.
-  - It works very well for some people with certain cancers, but not for everyone, and tests on the tumour can help predict who benefits.
-  - Side effects are different from chemotherapy and can affect any organ, so report new symptoms early.
 instagram: ""
-pillar: F. Treatment options
-primary_keyword: what is immunotherapy
-awareness_event: World Cancer Day (4 February)
-draft: true
+draft: false
 ---
 World Cancer Day is on 4 February, and it's a good time to look at one of the biggest changes in cancer treatment over the last fifteen years. Patients and families often come in having read about **immunotherapy**. Some hear it described as a miracle cure. Others are told it's only for the very rich, or only a last resort.
 
@@ -75,8 +89,6 @@ Your doctor may test your tumour to help predict benefit:
 These tests guide decisions but aren't perfect. Some patients with low scores still respond, and some with high scores don't.
 
 Some cancers, such as most pancreatic cancers, rarely respond to current immunotherapy. For many cancers, surgery, chemotherapy and radiation remain the main treatments.
-
-[DR. SURAGA: Add a line from your practice about the most common misconception patients have when they ask about immunotherapy.]
 
 ## Side effects
 
