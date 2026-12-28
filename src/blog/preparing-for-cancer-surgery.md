@@ -1,31 +1,40 @@
 ---
+description: >-
+  Preparing for cancer surgery: how walking, breathing exercises, food, stopping
+  tobacco and planning at home in the weeks before can help you recover faster.
+pillar: F. Treatment options
+primary_keyword: preparing for cancer surgery
+awareness_event: none
 title: "Preparing for cancer surgery: the weeks before"
 date: 2027-01-07
+summary: >-
+  The weeks before an operation are not just waiting time. Simple steps at home
+  can help you recover faster and more safely. Here is a practical checklist.
 category: Patient guides
 series: Surgery explained
-summary: The weeks before an operation are not just waiting time. Simple steps at home can help you recover faster and more safely. Here is a practical checklist.
-description: "Preparing for cancer surgery: how walking, breathing exercises, food, stopping tobacco and planning at home in the weeks before can help you recover faster."
 cover: /uploads/images/cover-preparing-for-cancer-surgery.jpg
-coverAlt: "Illustrated cover showing the title, Preparing for cancer surgery: The weeks before"
+coverAlt: >-
+  Illustrated cover showing the title, Preparing for cancer surgery: The weeks
+  before
+takeaways:
+  - The weeks before surgery are a chance to get stronger, not just to wait.
+  - Stopping tobacco, even a few weeks before, helps your lungs and wound heal.
+  - Daily walking, breathing exercises and enough protein make recovery easier.
+  - >-
+    Never stop any medicine on your own. Bring a full list to your pre-surgery
+    check.
+  - >-
+    Plan the practical side early, including who will stay with you and
+    insurance approvals.
 tags:
   - cancer surgery
   - preparing for surgery
   - recovery
   - prehabilitation
   - patient guide
-takeaways:
-  - The weeks before surgery are a chance to get stronger, not just to wait.
-  - Stopping tobacco, even a few weeks before, helps your lungs and wound heal.
-  - Daily walking, breathing exercises and enough protein make recovery easier.
-  - Never stop any medicine on your own. Bring a full list to your pre-surgery check.
-  - Plan the practical side early, including who will stay with you and insurance approvals.
 instagram: ""
-pillar: F. Treatment options
-primary_keyword: preparing for cancer surgery
-awareness_event: none
-draft: true
+draft: false
 ---
-
 Once a date is fixed for cancer surgery, many families feel there's nothing to do but wait and worry. Relatives arrive, everyone has advice, and the patient is often told to rest as much as possible.
 
 In fact, the weeks before an operation are valuable. What you do in this time can make a real difference to how quickly and safely you recover. This guide to **preparing for cancer surgery** covers the steps that help most, along with the practical planning that's easy to forget.
@@ -53,8 +62,6 @@ If you find it hard to stop, tell your doctor. Support and medicines to help wit
 **Breathing exercises** help your lungs after surgery. Practise slow, deep breaths a few times a day. Your team may give you a small breathing device called an **incentive spirometer** and show you how to use it.
 
 If you have heart or lung problems, or get breathless easily, ask your doctor how much activity is safe for you.
-
-[DR. SURAGA: Add a line from your practice about how patients who stayed active before surgery tended to manage the first days after it, if this matches your experience.]
 
 ## Eat well, especially protein
 
@@ -98,7 +105,7 @@ This is a good time to ask questions. You'll also get clear instructions about w
 
 ### Should I rest completely before my operation?
 
-No. Gentle, regular activity like walking helps your body cope with surgery and recover afterwards. Rest when you're tired, but try not to spend the days lying in bed.
+1. Gentle, regular activity like walking helps your body cope with surgery and recover afterwards. Rest when you're tired, but try not to spend the days lying in bed.
 
 ### Is it too late to stop smoking if my surgery is next week?
 
