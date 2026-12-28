@@ -1,29 +1,43 @@
 ---
+description: >-
+  Hallmarks of cancer explained simply: why cancer cells keep dividing, ignore
+  stop signals, refuse to die and never age, and how treatments target these
+  faults.
+pillar: K. Special topics
+primary_keyword: hallmarks of cancer
+awareness_event: none
 title: Why cancer cells don't stop growing
 date: 2027-01-04
+summary: >-
+  Scientists describe a set of abilities that every cancer cell picks up, called
+  the hallmarks of cancer. This part explains the first four in everyday
+  language, and how they shape modern treatment.
 category: Patient guides
 series: Understanding cancer
 seriesPart: 3
-summary: Scientists describe a set of abilities that every cancer cell picks up, called the hallmarks of cancer. This part explains the first four in everyday language, and how they shape modern treatment.
-description: "Hallmarks of cancer explained simply: why cancer cells keep dividing, ignore stop signals, refuse to die and never age, and how treatments target these faults."
 cover: /uploads/images/cover-why-cancer-cells-dont-stop-growing.jpg
-coverAlt: "Illustrated cover showing the title, Why cancer cells don't stop growing: The hallmarks of cancer, simply explained"
+coverAlt: >-
+  Illustrated cover showing the title, Why cancer cells don't stop growing: The
+  hallmarks of cancer, simply explained
+takeaways:
+  - >-
+    Cancer cells have a "stuck accelerator", so they keep getting the signal to
+    divide.
+  - >-
+    They also have "broken brakes", because the genes that normally stop growth
+    no longer work.
+  - >-
+    They avoid the self-destruct programme that removes damaged cells, and they
+    can keep dividing without ageing.
+  - Many modern cancer medicines are designed to target exactly these faults.
 tags:
   - hallmarks of cancer
   - cancer cells
   - how cancer grows
   - oncogenes
   - tumour suppressor genes
-takeaways:
-  - Cancer cells have a "stuck accelerator", so they keep getting the signal to divide.
-  - They also have "broken brakes", because the genes that normally stop growth no longer work.
-  - They avoid the self-destruct programme that removes damaged cells, and they can keep dividing without ageing.
-  - Many modern cancer medicines are designed to target exactly these faults.
 instagram: ""
-pillar: K. Special topics
-primary_keyword: hallmarks of cancer
-awareness_event: none
-draft: true
+draft: false
 ---
 In the first two parts of this series, we saw that cancer starts when a cell's DNA is damaged, and looked at what causes that damage. A natural next question is: what exactly does the damage do? Why does a cancer cell keep growing when the cells around it know when to stop?
 
@@ -58,8 +72,6 @@ The BRCA1 and BRCA2 genes, which some families inherit in a faulty form, are als
 Healthy cells have a built-in safety programme. When a cell is badly damaged, it destroys itself in a tidy, controlled way. This is called **apoptosis** (pronounced a-pop-TOE-sis), or programmed cell death. Every day, your body quietly removes billions of cells this way.
 
 Cancer cells find ways to switch this off. They carry damage that should trigger self-destruction, yet they survive. This is one reason cancer cells can be stubborn: many chemotherapy drugs and radiation work by causing so much damage that cells trigger apoptosis, and some cancer cells resist this.
-
-[DR. SURAGA: Add a line from your practice about how you explain to patients why the same chemotherapy works very well for some cancers and less well for others.]
 
 ## Hallmark 4: the cell never ages
 
