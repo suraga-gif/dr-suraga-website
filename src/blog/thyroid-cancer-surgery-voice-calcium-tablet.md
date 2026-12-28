@@ -1,28 +1,44 @@
 ---
+description: >-
+  Thyroid cancer surgery explained: total vs half thyroidectomy, effects on
+  voice and calcium, thyroxine tablets, radioactive iodine, recovery time and
+  follow-up.
+pillar: F. Treatment options
+primary_keyword: thyroid cancer surgery
+awareness_event: Thyroid Awareness Month (January)
 title: "Thyroid cancer surgery: your voice, calcium and the daily tablet"
 date: 2027-01-21
+summary: >-
+  If you've been told you need thyroid surgery for cancer, you probably have
+  questions about your voice, your calcium levels and taking a tablet for life.
+  Here is what to expect, before and after.
 category: Head and neck
 series: Cancer awareness
-summary: If you've been told you need thyroid surgery for cancer, you probably have questions about your voice, your calcium levels and taking a tablet for life. Here is what to expect, before and after.
-description: "Thyroid cancer surgery explained: total vs half thyroidectomy, effects on voice and calcium, thyroxine tablets, radioactive iodine, recovery time and follow-up."
 cover: /uploads/images/cover-thyroid-cancer-surgery-voice-calcium-tablet.jpg
-coverAlt: "Illustrated cover showing the title, Thyroid cancer surgery: Your voice, calcium and the daily tablet"
+coverAlt: >-
+  Illustrated cover showing the title, Thyroid cancer surgery: Your voice,
+  calcium and the daily tablet
+takeaways:
+  - >-
+    Most thyroid cancers are slow-growing and have an excellent outlook with
+    treatment.
+  - >-
+    Surgery removes either half of the thyroid or the whole gland, depending on
+    the cancer's size and spread.
+  - >-
+    Temporary hoarseness and low calcium can happen after surgery. Most cases
+    recover within weeks to months.
+  - >-
+    After total thyroidectomy, a daily thyroxine tablet replaces the missing
+    hormone, and most people feel normal on it.
 tags:
   - thyroid cancer surgery
   - thyroidectomy
   - thyroid cancer
   - thyroxine
   - Thyroid Awareness Month
-takeaways:
-  - Most thyroid cancers are slow-growing and have an excellent outlook with treatment.
-  - Surgery removes either half of the thyroid or the whole gland, depending on the cancer's size and spread.
-  - Temporary hoarseness and low calcium can happen after surgery. Most cases recover within weeks to months.
-  - After total thyroidectomy, a daily thyroxine tablet replaces the missing hormone, and most people feel normal on it.
 instagram: ""
-pillar: F. Treatment options
-primary_keyword: thyroid cancer surgery
-awareness_event: Thyroid Awareness Month (January)
-draft: true
+draft: false
 ---
 A diagnosis of thyroid cancer can feel overwhelming, especially when it arrives after months of tests on a nodule. Most thyroid cancers, though, grow slowly and respond very well to treatment.
 
@@ -62,8 +78,6 @@ Two small nerves run very close to the thyroid. The main one, the **recurrent la
 Even so, the voice may be **hoarse, weak or tire easily** for a while after surgery. This is usually because the nerve has been stretched or bruised, and it recovers over weeks to a few months. Permanent nerve damage is uncommon in experienced hands.
 
 Singers, teachers and others who rely on their voice should mention it before surgery, so the team can plan and arrange speech therapy if needed.
-
-[DR. SURAGA: Add a line from your practice about the voice concern patients most often raise before thyroid surgery.]
 
 ## What about calcium?
 
