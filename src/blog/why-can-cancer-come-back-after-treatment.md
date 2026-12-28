@@ -37,7 +37,7 @@ tags:
   - adjuvant therapy
   - survivorship
 instagram: ""
-draft: true
+draft: false
 ---
 After cancer surgery, patients often ask some version of the same question: "Doctor, you removed it all. So why do I need more treatment? And why do I have to keep coming back for check-ups?" Others, a few years later, ask something harder: "It was gone. Why has it come back?"
 
