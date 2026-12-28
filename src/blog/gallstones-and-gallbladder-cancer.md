@@ -1,27 +1,43 @@
 ---
+description: >-
+  Can gallstones cause gallbladder cancer? Learn about the link, who is at
+  higher risk in India, warning signs like jaundice, and when gallbladder
+  removal is advised.
+pillar: D. Cancer types
+primary_keyword: gallbladder cancer and gallstones
+awareness_event: none
 title: "Gallstones and gallbladder cancer: what's the link?"
 date: 2027-02-04
+summary: >-
+  Gallbladder cancer is unusually common in parts of India, and gallstones are
+  its biggest risk factor. Here is what that means for people with stones, which
+  symptoms matter, and why the gallbladder report after surgery is important.
 category: Pancreas and bile duct
 series: Know your cancer
-summary: Gallbladder cancer is unusually common in parts of India, and gallstones are its biggest risk factor. Here is what that means for people with stones, which symptoms matter, and why the gallbladder report after surgery is important.
-description: "Can gallstones cause gallbladder cancer? Learn about the link, who is at higher risk in India, warning signs like jaundice, and when gallbladder removal is advised."
 cover: /uploads/images/cover-gallstones-and-gallbladder-cancer.jpg
-coverAlt: "Illustrated cover showing the title, Gallstones and gallbladder cancer: What's the link?"
+coverAlt: >-
+  Illustrated cover showing the title, Gallstones and gallbladder cancer: What's
+  the link?
+takeaways:
+  - >-
+    Most people with gallstones never get gallbladder cancer, but long-standing
+    stones are its biggest risk factor.
+  - >-
+    Gallbladder cancer is more common in north and north-east India, especially
+    in women.
+  - >-
+    Early gallbladder cancer usually causes no symptoms. Jaundice, weight loss
+    and a lump in the upper abdomen are late signs.
+  - >-
+    The gallbladder removed during routine stone surgery is checked under a
+    microscope, and sometimes finds an early cancer.
 tags:
   - gallbladder cancer
   - gallstones
   - jaundice
   - cholecystectomy
   - gallbladder polyp
-takeaways:
-  - Most people with gallstones never get gallbladder cancer, but long-standing stones are its biggest risk factor.
-  - Gallbladder cancer is more common in north and north-east India, especially in women.
-  - Early gallbladder cancer usually causes no symptoms. Jaundice, weight loss and a lump in the upper abdomen are late signs.
-  - The gallbladder removed during routine stone surgery is checked under a microscope, and sometimes finds an early cancer.
 instagram: ""
-pillar: D. Cancer types
-primary_keyword: gallbladder cancer and gallstones
-awareness_event: none
 draft: true
 ---
 Gallstones are very common. Many people find out about them by chance on an ultrasound done for something else. Others learn the hard way, with a sudden attack of pain after a heavy meal. Once stones are found, a common question follows: "Should I get my gallbladder removed, or can I just leave it?"
@@ -74,8 +90,6 @@ Possible symptoms include:
 - **Fever**
 
 Typical gallstone pain comes in attacks, often after fatty meals, and settles within hours. A change from that pattern to constant pain, especially with weight loss or jaundice, needs prompt attention.
-
-[DR. SURAGA: Add a line from your practice about how often gallbladder cancer is found after a routine gallbladder removal, or at a late stage with jaundice.]
 
 ## Should gallstones always be removed?
 
