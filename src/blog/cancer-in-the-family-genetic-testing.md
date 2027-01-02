@@ -115,7 +115,7 @@ Talk to your doctor about genetic counselling if your family has any of the warn
 
 ### Should everyone get a genetic test for cancer?
 
-1. Testing is most useful for people with a suggestive personal or family history. Testing people at low risk can produce confusing results without much benefit.
+No. Testing is most useful for people with a suggestive personal or family history. Testing people at low risk can produce confusing results without much benefit.
 
 ### Can children be tested?
 

@@ -118,7 +118,7 @@ The 2025 to 2027 campaign theme is "United by Unique". Its third year focuses on
 
 ### Is it rude to ask my doctor for a second opinion?
 
-1. Second opinions are common in cancer care, and most specialists are happy to share your reports. A second opinion can confirm the plan or offer another option.
+No. Second opinions are common in cancer care, and most specialists are happy to share your reports. A second opinion can confirm the plan or offer another option.
 
 ### Why does my treatment differ from what I read online?
 

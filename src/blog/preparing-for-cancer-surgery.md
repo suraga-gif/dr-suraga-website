@@ -105,7 +105,7 @@ This is a good time to ask questions. You'll also get clear instructions about w
 
 ### Should I rest completely before my operation?
 
-1. Gentle, regular activity like walking helps your body cope with surgery and recover afterwards. Rest when you're tired, but try not to spend the days lying in bed.
+No. Gentle, regular activity like walking helps your body cope with surgery and recover afterwards. Rest when you're tired, but try not to spend the days lying in bed.
 
 ### Is it too late to stop smoking if my surgery is next week?
 

@@ -127,7 +127,7 @@ Also see a doctor for any bleeding after menopause.
 
 ### Is every ovarian cyst cancer?
 
-1. Most ovarian cysts are harmless, especially in women who still have periods. Many go away on their own. Your doctor will decide based on the cyst's appearance on ultrasound, your age and sometimes CA-125, whether it needs watching or removal.
+No. Most ovarian cysts are harmless, especially in women who still have periods. Many go away on their own. Your doctor will decide based on the cyst's appearance on ultrasound, your age and sometimes CA-125, whether it needs watching or removal.
 
 ### Can ovarian cancer be prevented?
 
